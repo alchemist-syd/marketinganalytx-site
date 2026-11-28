@@ -25,7 +25,7 @@
    strictly necessary to operate the form, load regardless of the choice made here, and are disclosed
    as such in Sections 2, 5 and 8 of the Privacy Policy. Keep the two in step. */
 (function () {
-  var GA_ID = 'G-WSH68JQ808'; // Google Analytics 4 measurement ID (reference — set in the page <head>)
+  var GA_ID = 'G-9JQ44SNL4E'; // Google Analytics 4 measurement ID (reference — set in the page <head>)
   var ADS_ID = 'AW-18449704191'; // Google Ads tag (reference — set in the page <head>)
   var KEY = 'pax-cookie-consent';
   var SELF = document.currentScript;
