@@ -1,5 +1,5 @@
 /* Marketing Analytx — website stylesheet. Tokens from the Marketing Analytx design system.
-   Web type: Gotham (Book 400, Medium 500, Bold 700) and Amsterdam One, self-hosted from assets/fonts/ as Latin subsets. No third-party font service. */
+   Web type: Montserrat / Yellowtail (the design system's web fallbacks for Gotham / Amsterdam). */
 @font-face{font-family:'Gotham';src:url(assets/fonts/gotham-book.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
 @font-face{font-family:'Gotham';src:url(assets/fonts/gotham-medium.woff2) format('woff2');font-weight:500;font-style:normal;font-display:swap}
 @font-face{font-family:'Gotham';src:url(assets/fonts/gotham-bold.woff2) format('woff2');font-weight:700;font-style:normal;font-display:swap}
@@ -7,7 +7,7 @@
 :root{--burgundy-950:#1c0810;--burgundy-900:#3a1020;--burgundy-800:#5c1830;--burgundy-700:#7e2040;--burgundy-600:#962848;--burgundy-500:#a83050;--burgundy-400:#c45872;--burgundy-300:#d88498;--burgundy-200:#e8b0be;--burgundy-100:#f4d8df;--burgundy-50:#faf0f3;--teal-800:#0f4d54;--teal-700:#166872;--teal-600:#1d8390;--teal-500:#249eae;--teal-400:#50b5c2;--teal-300:#7cccd6;--teal-100:#d4f0f4;--teal-50:#edf8fa;--gold-800:#60460c;--gold-600:#a67a18;--gold-500:#c9941e;--gold-400:#d6ac4a;--gold-50:#fdf8ee;--grey-950:#1a1718;--grey-900:#2d2a2b;--grey-800:#454142;--grey-700:#5e5a5b;--grey-600:#7a7677;--grey-500:#969293;--grey-300:#c6c2c3;--grey-200:#dedadb;--grey-100:#f0eced;--grey-50:#f8f6f7;--white:#fff;--line-on-dark:rgba(232,176,190,.28);--radius-xs:2px;--radius-sm:4px;--radius-md:8px;--radius-lg:12px;--radius-xl:16px;--radius-circle:9999px;--shadow-1:0 1px 3px rgba(28,8,16,.08),0 1px 2px rgba(28,8,16,.06);--shadow-2:0 4px 12px rgba(28,8,16,.10),0 2px 4px rgba(28,8,16,.06);--shadow-3:0 12px 32px rgba(28,8,16,.12),0 4px 8px rgba(28,8,16,.06);--glow-teal:0 0 16px rgba(36,158,174,.35);--wrap:1200px;--narrow:720px;--gutter:clamp(16px,4vw,48px);--sect:clamp(48px,8vw,96px);--ease:cubic-bezier(.22,.61,.36,1)}
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{margin:0;font-family:'Gotham',system-ui,-apple-system,sans-serif;font-size:15px;font-weight:400;line-height:1.6;color:var(--grey-800);background:var(--white);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+body{margin:0;font-family:'Gotham','Montserrat',system-ui,-apple-system,sans-serif;font-size:15px;font-weight:400;line-height:1.6;color:var(--grey-800);background:var(--white);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
 img{max-width:100%;height:auto;display:block}
 h1,h2,h3,h4{margin:0;color:var(--burgundy-900);text-wrap:balance}
 p{margin:0;text-wrap:pretty}
@@ -38,7 +38,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{o
 .mute{color:var(--grey-700)}
 .crumbs,.spec th,.quote footer,.prose figcaption,.tag{color:var(--grey-700)}
 .inv .mute,.deep .mute{color:rgba(232,176,190,.72)}
-.script{font-family:'Amsterdam',cursive;font-weight:400}
+.script{font-family:'Amsterdam','Yellowtail',cursive;font-weight:400}
 .measure{max-width:64ch}
 .tnum{font-variant-numeric:tabular-nums}
 .eyebrow{display:inline-flex;align-items:center;gap:9px;font-size:11px;line-height:16px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--burgundy-700)}
@@ -222,7 +222,7 @@ img.field{object-fit:cover}
 /* --- quote --- */
 .quote{margin:0;display:flex;flex-direction:column;gap:20px;border:1px solid var(--grey-200);border-radius:var(--radius-md);padding:clamp(24px,2.6vw,36px)}
 .quote:nth-child(even){border-radius:var(--radius-md)}
-.quote blockquote p::before,.quote blockquote p::after{font-family:'Amsterdam',cursive;font-size:2.4em;line-height:0;color:var(--burgundy-300);vertical-align:-.28em}
+.quote blockquote p::before,.quote blockquote p::after{font-family:'Amsterdam','Yellowtail',cursive;font-size:2.4em;line-height:0;color:var(--burgundy-300);vertical-align:-.28em}
 .quote blockquote p::before{content:"\201C";margin-right:.22em}
 .quote blockquote p::after{content:"\201D";margin-left:.14em}
 .quote p{font-size:18px;font-weight:400;line-height:1.556;color:var(--burgundy-900)}
@@ -280,31 +280,31 @@ html{scroll-behavior:auto}
 
 /* --- branding icon sprite (assets/img/brand-icons-set.svg, 4900x1520; 300-unit cells) --- */
 .bicon{display:block;margin-bottom:18px;background-image:url(assets/img/brand-icons-set.svg);background-repeat:no-repeat;flex:none}
-.bicon{width:34px;height:34px;background-size:272px 34px}
-.bicon.bicon--strategy{background-position:-0px 0}
-.bicon.bicon--vision{background-position:-34px 0}
-.bicon.bicon--positioning{background-position:-68px 0}
-.bicon.bicon--branding{background-position:-102px 0}
-.bicon.bicon--stationery{background-position:-136px 0}
-.bicon.bicon--product{background-position:-170px 0}
-.bicon.bicon--promotion{background-position:-204px 0}
-.bicon.bicon--concept{background-position:-238px 0}
-.bicon--lg{width:46px;height:46px;background-size:368px 46px}
-.bicon--lg.bicon--strategy{background-position:-0px 0}
-.bicon--lg.bicon--vision{background-position:-46px 0}
-.bicon--lg.bicon--positioning{background-position:-92px 0}
-.bicon--lg.bicon--branding{background-position:-138px 0}
-.bicon--lg.bicon--stationery{background-position:-184px 0}
-.bicon--lg.bicon--product{background-position:-230px 0}
-.bicon--lg.bicon--promotion{background-position:-276px 0}
-.bicon--lg.bicon--concept{background-position:-322px 0}
+.bicon{width:34px;height:34px;background-size:555.3px 172.3px}
+.bicon.bicon--strategy{background-position:-351.7px -9.2px}
+.bicon.bicon--vision{background-position:-458.2px -121.2px}
+.bicon.bicon--positioning{background-position:-191.6px -121.2px}
+.bicon.bicon--branding{background-position:-138.4px -9.2px}
+.bicon.bicon--stationery{background-position:-191.6px -66.3px}
+.bicon.bicon--product{background-position:-244.9px -9.2px}
+.bicon.bicon--promotion{background-position:-511.5px -66.3px}
+.bicon.bicon--concept{background-position:-458.2px -66.3px}
+.bicon--lg{width:46px;height:46px;background-size:751.3px 233.1px}
+.bicon--lg.bicon--strategy{background-position:-475.8px -12.4px}
+.bicon--lg.bicon--vision{background-position:-619.9px -163.9px}
+.bicon--lg.bicon--positioning{background-position:-259.3px -163.9px}
+.bicon--lg.bicon--branding{background-position:-187.2px -12.4px}
+.bicon--lg.bicon--stationery{background-position:-259.3px -89.7px}
+.bicon--lg.bicon--product{background-position:-331.4px -12.4px}
+.bicon--lg.bicon--promotion{background-position:-692.0px -89.7px}
+.bicon--lg.bicon--concept{background-position:-619.9px -89.7px}
 .bicon.bicon--digital,.bicon--lg.bicon--digital{background-image:url(assets/icons/digital-marketing.svg);background-size:contain;background-position:center}
 
 /* --- customer voice: phrases buyers actually say, set in the script face --- */
-.voice{font-family:'Amsterdam',cursive;font-weight:400;font-size:clamp(26px,2.6vw,34px);line-height:1.65;padding-bottom:.12em;color:var(--burgundy-600);margin:0;text-wrap:balance}
+.voice{font-family:'Amsterdam','Yellowtail',cursive;font-weight:400;font-size:clamp(24px,2.4vw,32px);line-height:1.3;color:var(--burgundy-600);margin:0;text-wrap:balance}
 .voice::before{content:"\201C"}.voice::after{content:"\201D"}
-.voice--sm{font-size:26px}
-.voice--lg{font-size:clamp(34px,3.9vw,52px)}
+.voice--sm{font-size:24px}
+.voice--lg{font-size:clamp(32px,3.6vw,48px)}
 .inv .voice,.deep .voice,.hero .voice{color:var(--teal-300)}
 .voices{display:grid;gap:clamp(18px,2vw,26px)}
 .voicepanel{background:var(--burgundy-50);border-radius:var(--radius-lg);padding:clamp(26px,3.4vw,46px)}
@@ -318,13 +318,17 @@ html{scroll-behavior:auto}
 
 .inv .steps li::before,.deep .steps li::before{color:var(--burgundy-300)}
 
+/* INTERIM — service icons hidden until new-brand artwork is supplied.
+   Drop the new files in at assets/img/brand-icons-set.svg and assets/icons/digital-marketing.svg
+   (same sprite grid / same names), then delete this rule to bring the icons back. */
+.bicon{display:none!important}
 
 /* --- quote boxes: one oversized opening quote mark spilling over the top-left corner of the box.
-   Glyph geometry (Amsterdam One, line-height 1): ink starts 0.047em in from the left and 0.369em down from the top,
+   Glyph geometry (Yellowtail, line-height 1): ink starts 0.203em in from the left and 0.1795em down from the top,
    so --dx/--dy are how far the visible mark spills outside the box. --- */
 .voicepanel,.quote{position:relative}
 .voicepanel>*,.quote>*{position:relative;z-index:1}
-.voicepanel::before,.quote::before{content:"\201C";position:absolute;z-index:0;font-family:'Amsterdam',cursive;font-weight:400;font-size:var(--q);line-height:1;left:calc(-.047 * var(--q) - var(--dx));top:calc(-.369 * var(--q) - var(--dy));color:var(--burgundy-300);pointer-events:none}
+.voicepanel::before,.quote::before{content:"\201C";position:absolute;z-index:0;font-family:'Amsterdam','Yellowtail',cursive;font-weight:400;font-size:var(--q);line-height:1;left:calc(-.203 * var(--q) - var(--dx));top:calc(-.1795 * var(--q) - var(--dy));color:var(--burgundy-300);pointer-events:none}
 .voicepanel{--q:clamp(380px,42vw,600px);--dx:clamp(10px,calc(5vw - 8px),70px);--dy:clamp(40px,4vw,52px);padding-top:calc(clamp(26px,3.4vw,46px) + 26px)}
 .quote{--q:clamp(300px,26vw,360px);--dx:clamp(10px,1.6vw,16px);--dy:42px;margin-top:30px}
 .voicepanel .voice::before,.voicepanel .voice::after,.quote blockquote p::before,.quote blockquote p::after{content:none}
@@ -333,4 +337,10 @@ html{scroll-behavior:auto}
 /* --- single-quote panel: one customer line set larger than the pink box, so the words run past its left and right edges.
    The overhang stays smaller than the column gap on desktop and the page gutter on phones. --- */
 .voicepanel--solo{padding-top:clamp(64px,7vw,96px);padding-bottom:clamp(40px,5vw,64px)}
-.voicepanel--solo .voice{font-size:clamp(40px,5.2vw,76px);line-height:1.5;margin-inline:calc(-1 * (clamp(26px,3.4vw,46px) + clamp(10px,3vw,44px)))}
+.voicepanel--solo .voice{font-size:clamp(40px,5.2vw,76px);line-height:1.15;margin-inline:calc(-1 * (clamp(26px,3.4vw,46px) + clamp(10px,3vw,44px)))}
+
+/* Home hero banner: short, wide image first, text below */
+.herobanner{position:relative;z-index:1;line-height:0;background:var(--burgundy-800)}
+.herobanner img{display:block;width:100%;height:auto;aspect-ratio:2576/736;min-height:168px;object-fit:cover;object-position:center}
+.herobanner::after{content:"";position:absolute;left:0;right:0;bottom:0;height:34%;background:linear-gradient(to bottom,rgba(92,24,48,0),var(--burgundy-800))}
+@media(min-width:1700px){.herobanner img{max-height:520px}}
