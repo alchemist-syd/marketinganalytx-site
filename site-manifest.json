@@ -1,0 +1,1103 @@
+{
+  "site": "marketinganalytx.com",
+  "note": "Active copy of every file that goes on the web server. Files live under site/ at the same paths as on the server.",
+  "updated": "2026-11-23",
+  "pages": [
+    {
+      "group": "Main",
+      "path": "/",
+      "file": "index.html",
+      "title": "Fractional CMO for life science startups"
+    },
+    {
+      "group": "Main",
+      "path": "/about/",
+      "file": "about/index.html",
+      "title": "About Matthew McGann and Marketing Analytx"
+    },
+    {
+      "group": "Main",
+      "path": "/contact/",
+      "file": "contact/index.html",
+      "title": "Contact Us"
+    },
+    {
+      "group": "Main",
+      "path": "/90-days-to-market/",
+      "file": "90-days-to-market/index.html",
+      "title": "90 Days to Market — a fixed-scope program"
+    },
+    {
+      "group": "Main",
+      "path": "/startup-marketing-challenges/",
+      "file": "startup-marketing-challenges/index.html",
+      "title": "Overwhelmed by startup marketing? Help for your first 12 months"
+    },
+    {
+      "group": "Services",
+      "path": "/services/",
+      "file": "services/index.html",
+      "title": "Marketing services for life science startups"
+    },
+    {
+      "group": "Services",
+      "path": "/services/brand-messaging/",
+      "file": "services/brand-messaging/index.html",
+      "title": "Brand and messaging for science companies"
+    },
+    {
+      "group": "Services",
+      "path": "/services/content-development/",
+      "file": "services/content-development/index.html",
+      "title": "Technical content development for life science"
+    },
+    {
+      "group": "Services",
+      "path": "/services/digital-marketing/",
+      "file": "services/digital-marketing/index.html",
+      "title": "Digital marketing and demand generation for technical companies"
+    },
+    {
+      "group": "Services",
+      "path": "/services/fractional-cmo/",
+      "file": "services/fractional-cmo/index.html",
+      "title": "Fractional CMO for instrumentation and biotech"
+    },
+    {
+      "group": "Services",
+      "path": "/services/market-research-positioning/",
+      "file": "services/market-research-positioning/index.html",
+      "title": "Market research and positioning for instrument makers"
+    },
+    {
+      "group": "Services",
+      "path": "/services/product-launch/",
+      "file": "services/product-launch/index.html",
+      "title": "Instrument and product launch marketing"
+    },
+    {
+      "group": "Services",
+      "path": "/services/sales-enablement/",
+      "file": "services/sales-enablement/index.html",
+      "title": "Sales enablement for capital equipment"
+    },
+    {
+      "group": "Services",
+      "path": "/services/strategic-planning/",
+      "file": "services/strategic-planning/index.html",
+      "title": "Marketing strategic planning for life science"
+    },
+    {
+      "group": "Services",
+      "path": "/services/workshops-training/",
+      "file": "services/workshops-training/index.html",
+      "title": "Marketing workshops for technical teams"
+    },
+    {
+      "group": "Insight",
+      "path": "/insight/",
+      "file": "insight/index.html",
+      "title": "Insight: white papers, blog and talks"
+    },
+    {
+      "group": "Insight",
+      "path": "/insight/talks/",
+      "file": "insight/talks/index.html",
+      "title": "Talks and webinars"
+    },
+    {
+      "group": "Insight",
+      "path": "/insight/blog/",
+      "file": "insight/blog/index.html",
+      "title": "Blog: notes on selling technical products"
+    },
+    {
+      "group": "Insight",
+      "path": "/insight/blog/a-better-spec-does-not-sell-an-instrument/",
+      "file": "insight/blog/a-better-spec-does-not-sell-an-instrument/index.html",
+      "title": "A Better Specification Does Not Sell an Instrument"
+    },
+    {
+      "group": "Insight",
+      "path": "/insight/blog/pipeline-maths-for-capital-equipment/",
+      "file": "insight/blog/pipeline-maths-for-capital-equipment/index.html",
+      "title": "Pipeline math for capital equipment"
+    },
+    {
+      "group": "Insight",
+      "path": "/insight/blog/stop-explaining-the-science/",
+      "file": "insight/blog/stop-explaining-the-science/index.html",
+      "title": "Stop explaining the science"
+    },
+    {
+      "group": "Insight",
+      "path": "/insight/blog/the-two-audiences-problem/",
+      "file": "insight/blog/the-two-audiences-problem/index.html",
+      "title": "The two audiences problem"
+    },
+    {
+      "group": "Insight",
+      "path": "/insight/blog/what-ninety-days-actually-buys-you/",
+      "file": "insight/blog/what-ninety-days-actually-buys-you/index.html",
+      "title": "What ninety days actually buys you"
+    },
+    {
+      "group": "Insight",
+      "path": "/insight/blog/who-actually-signs-the-purchase-order/",
+      "file": "insight/blog/who-actually-signs-the-purchase-order/index.html",
+      "title": "Who actually signs the purchase order"
+    },
+    {
+      "group": "Insight",
+      "path": "/insight/white-papers/",
+      "file": "insight/white-papers/index.html",
+      "title": "White papers on method, market and pipeline"
+    },
+    {
+      "group": "Insight",
+      "path": "/insight/white-papers/characterisation-data-investors-expect/",
+      "file": "insight/white-papers/characterisation-data-investors-expect/index.html",
+      "title": "Characterization data investors expect to se"
+    },
+    {
+      "group": "Insight",
+      "path": "/insight/white-papers/choosing-a-particle-sizing-method/",
+      "file": "insight/white-papers/choosing-a-particle-sizing-method/index.html",
+      "title": "Choosing a particle sizing method"
+    },
+    {
+      "group": "Insight",
+      "path": "/insight/white-papers/instrumentation-for-an-early-stage-lab/",
+      "file": "insight/white-papers/instrumentation-for-an-early-stage-lab/index.html",
+      "title": "What instrumentation belongs in an early-sta"
+    },
+    {
+      "group": "Insight",
+      "path": "/insight/white-papers/marketing-to-formulation-scientists/",
+      "file": "insight/white-papers/marketing-to-formulation-scientists/index.html",
+      "title": "Marketing to formulation scientists"
+    },
+    {
+      "group": "Insight",
+      "path": "/insight/white-papers/pipeline-with-a-long-sales-cycle/",
+      "file": "insight/white-papers/pipeline-with-a-long-sales-cycle/index.html",
+      "title": "Building a pipeline with a 12-month sales cy"
+    },
+    {
+      "group": "Insight",
+      "path": "/insight/white-papers/positioning-against-an-incumbent/",
+      "file": "insight/white-papers/positioning-against-an-incumbent/index.html",
+      "title": "Positioning an instrument against an entrenc"
+    },
+    {
+      "group": "Proof",
+      "path": "/proof/",
+      "file": "proof/index.html",
+      "title": "Example work and case studies"
+    },
+    {
+      "group": "Proof",
+      "path": "/proof/reviews/",
+      "file": "proof/reviews/index.html",
+      "title": "Client reviews"
+    },
+    {
+      "group": "Legal and utility",
+      "path": "/privacy/",
+      "file": "privacy/index.html",
+      "title": "Privacy Policy"
+    },
+    {
+      "group": "Legal and utility",
+      "path": "/terms/",
+      "file": "terms/index.html",
+      "title": "Terms and Conditions"
+    },
+    {
+      "group": "Legal and utility",
+      "path": "/thank-you/",
+      "file": "thank-you/index.html",
+      "title": "Thank you"
+    },
+    {
+      "group": "Legal and utility",
+      "path": "/404",
+      "file": "404.html",
+      "title": "Page not found"
+    },
+    {
+      "group": "Insight",
+      "path": "/insight/blog/how-a-small-team-runs-marketing/",
+      "file": "insight/blog/how-a-small-team-runs-marketing/index.html",
+      "title": "How a small team can run marketing without a marketing department"
+    }
+  ],
+  "files": [
+    {
+      "path": "404.html",
+      "bytes": 13681,
+      "sha256": "d6b5b243b6255a21ed5e1e96ffe442cea788786df55de4ceb76306f2a131d712"
+    },
+    {
+      "path": "90-days-to-market/index.html",
+      "bytes": 28211,
+      "sha256": "6cbfa80e0f88c54b61803e827ab7139fbabe3f1dcbe4e35ee2a6d12a4b96a8a6"
+    },
+    {
+      "path": "about/index.html",
+      "bytes": 25739,
+      "sha256": "7c79cee761b4a0a2c6afdb00d101e196709e2712902358f495cbae46a36d893b"
+    },
+    {
+      "path": "assets/apple-touch-icon.png",
+      "bytes": 13839,
+      "sha256": "3bda67d422fc9e8f46ce9a14ab2897f19dfa383690fb7206c2083ed20a910105"
+    },
+    {
+      "path": "assets/email/icon-globe.png",
+      "bytes": 6961,
+      "sha256": "5a53c78a7a1ed6e70357eb6d6cc7bef7ccf571a025ebe5ceaa1e5804905f15d6"
+    },
+    {
+      "path": "assets/email/icon-mail.png",
+      "bytes": 6442,
+      "sha256": "f7269c3c50c7fb0bc795482017077172f0f51be3cc0043407ec820e5d21836ad"
+    },
+    {
+      "path": "assets/email/icon-phone.png",
+      "bytes": 6641,
+      "sha256": "e28d3c264bea5ca74278f18130a0ca13f7273cf5d54fdc4669510e4b8bfc83c4"
+    },
+    {
+      "path": "assets/email/logo-signature.png",
+      "bytes": 49570,
+      "sha256": "1466cda4861fdb561cc2146f02f7d879b2d8a72c096d662788fb993c27c725f0"
+    },
+    {
+      "path": "assets/favicon-16.png",
+      "bytes": 603,
+      "sha256": "83459e84f03f2c437c4121c883f9c3ebe081c55a37afa2a8d08824a225c16ed4"
+    },
+    {
+      "path": "assets/favicon-32.png",
+      "bytes": 1404,
+      "sha256": "9fc4a5c074027f3dbaab706aabcc1b3833dc361882bb624310119d4032281440"
+    },
+    {
+      "path": "assets/favicon-48.png",
+      "bytes": 7864,
+      "sha256": "4b688fb7c3abd460ca082aea9cbd5320f3685fb7c8649ee686a9c61a621e67ec"
+    },
+    {
+      "path": "assets/fonts/amsterdam-one.woff2",
+      "bytes": 45352,
+      "sha256": "4e89a851b8820a95c8ec50204f3cd43982532de2eb4c3dfee4fb4609724259d8"
+    },
+    {
+      "path": "assets/fonts/gotham-bold.woff2",
+      "bytes": 15104,
+      "sha256": "579699f342ac8b0a35a9d123a76b3fe3de5fbc942073a738e72ebf3c12b8c7ea"
+    },
+    {
+      "path": "assets/fonts/gotham-book.woff2",
+      "bytes": 15820,
+      "sha256": "c14753a05fa273accda4465fa46859302bc1af2dcdf394d6085fcad8e47b0746"
+    },
+    {
+      "path": "assets/fonts/gotham-medium.woff2",
+      "bytes": 15904,
+      "sha256": "abaec00c5acf3c61e1a0c3848e2024b8ea6769d6d4d8b2bb5cce79efc2ef0490"
+    },
+    {
+      "path": "assets/icon-192.png",
+      "bytes": 14461,
+      "sha256": "45ca5d14518bc7dec3155daf1a2518bf85e377a5c63b05182c3fab8a334a35c6"
+    },
+    {
+      "path": "assets/icon-512.png",
+      "bytes": 33974,
+      "sha256": "3ce86f9e60f6811eae8902834831c0e8b7f22095771602ab4d44be544a5239fe"
+    },
+    {
+      "path": "assets/icons/contact-globe.png",
+      "bytes": 16729,
+      "sha256": "f3837bf5b3092ee0b6efc99dac4d37d3e3ac6dd4975f23bf4d53fe6cdc65e6a0"
+    },
+    {
+      "path": "assets/icons/contact-mail.png",
+      "bytes": 12978,
+      "sha256": "17130eaf24e7c70a93cf681e309ed069eebf9e8eec0139aea423dbe241a76fc8"
+    },
+    {
+      "path": "assets/icons/contact-phone.png",
+      "bytes": 11672,
+      "sha256": "b8a02314adc15d0de22473e055f57c5b4c5128b8397d2c874e57201a9bf75db7"
+    },
+    {
+      "path": "assets/icons/digital-marketing.svg",
+      "bytes": 8395,
+      "sha256": "ab37edf998fc65bf6838aad710e45c7af47baa67590ae661f469483216ec0fd2"
+    },
+    {
+      "path": "assets/img/ai-hands-console-1600.jpg",
+      "bytes": 198426,
+      "sha256": "6e65f43a09086e805c5f14551d8fb568502310cd24374d34b56d23b9874d49ac"
+    },
+    {
+      "path": "assets/img/blog/better-spec-hero-1000.jpg",
+      "bytes": 70126,
+      "sha256": "786069f867e5fa5b7c2441d409396e49eb727ad0edbccd166ebafb869872ba31"
+    },
+    {
+      "path": "assets/img/blog/better-spec-hero-2000.jpg",
+      "bytes": 182423,
+      "sha256": "3d3e2f9c2b4dae3c07c370eb69a2428fc1f839663b8bf0d8fa5b3f58955bd071"
+    },
+    {
+      "path": "assets/img/blog/how-a-small-team-runs-marketing-hero-1000.jpg",
+      "bytes": 52525,
+      "sha256": "a0551aeb72a42002c8441bbfbc022b197a0fcea733ef8338fa0e745c9ac4f8d5"
+    },
+    {
+      "path": "assets/img/blog/how-a-small-team-runs-marketing-hero-2000.jpg",
+      "bytes": 139581,
+      "sha256": "11e502db856fc18a70e48b97295f4b9b45b1ccc027a2e06002b9fa6465dba737"
+    },
+    {
+      "path": "assets/img/boardroom-strategy.jpg",
+      "bytes": 176765,
+      "sha256": "ca75926558a1a7b62517765292cd2c5ebb3647fc42e3192a14fc9f57f663eb30"
+    },
+    {
+      "path": "assets/img/brand-blocks-1600.jpg",
+      "bytes": 104635,
+      "sha256": "60bf7feaa3cd57a06e41cfae314b18fdac079c236cf609cfe6d667d4ba37e1c7"
+    },
+    {
+      "path": "assets/img/brand-icons-set.svg",
+      "bytes": 11555,
+      "sha256": "3f3866a4fde777cca43f5372a871f363ebb38f4edd454b4bf26339282d803fe3"
+    },
+    {
+      "path": "assets/img/conference-audience.jpg",
+      "bytes": 183952,
+      "sha256": "1e5b92c686dd03b66ba0738c0aafe07fe712894f895dd8e71618eb2d65323584"
+    },
+    {
+      "path": "assets/img/content-workflow.jpg",
+      "bytes": 120435,
+      "sha256": "fb5bdba962260d98bf83210efb65e793770ea5cde129b41fda916d54fc1ae59d"
+    },
+    {
+      "path": "assets/img/dashboard-laptop-band-2000.jpg",
+      "bytes": 98659,
+      "sha256": "aa21d66ed517395130201c1c1f9247faeae2463aa149c9a5b591d66f0682bdfe"
+    },
+    {
+      "path": "assets/img/digital-funnel-1600.jpg",
+      "bytes": 172471,
+      "sha256": "9e1f421419f44ed8948a261e228f1b7ba0c0602219f9a4f1e7a5f863716d0b7b"
+    },
+    {
+      "path": "assets/img/hero-privacy-lock-w1720.jpg",
+      "bytes": 123524,
+      "sha256": "f62685b1b3823a956ba51f74af7066cdbec835ee55e3b7b2592ef21051ca639c"
+    },
+    {
+      "path": "assets/img/hero-terms-compliance-w1720.jpg",
+      "bytes": 100769,
+      "sha256": "efa592ab2b0430598dd99166d641dc8ecb176450bfa7ae27aef617268c378d1c"
+    },
+    {
+      "path": "assets/img/launch-blocks.jpg",
+      "bytes": 203634,
+      "sha256": "023c7452dc406607c57f572777f78fb1f0f666c4f4cf5e3b66ced3d1e0b7081b"
+    },
+    {
+      "path": "assets/img/market-data-review.jpg",
+      "bytes": 224476,
+      "sha256": "0b129f5f5670d73805c145031a3a05ae0a908738586babffbf02af801120b2ec"
+    },
+    {
+      "path": "assets/img/matthew-mcgann-1600.jpg",
+      "bytes": 98037,
+      "sha256": "055e5a5aa5b77da815b55508e4e872bfee157c77454bc73a4375989e8b057442"
+    },
+    {
+      "path": "assets/img/sales-meeting-dashboard.jpg",
+      "bytes": 159206,
+      "sha256": "82edb230df1c2750ed0eb3956ff7bca94a458cc6b0223667d10d63f2548c3a06"
+    },
+    {
+      "path": "assets/img/sem-powder-dark-1600.jpg",
+      "bytes": 316463,
+      "sha256": "433a5a16be948011af22a63615657ae26ccc5e79f01555d3164bd444c5024022"
+    },
+    {
+      "path": "assets/img/strategy-review.jpg",
+      "bytes": 214716,
+      "sha256": "343deae448fdd262d54d7d0cc16aa3f7f60508a0b41add2fc703aafc3f5d0010"
+    },
+    {
+      "path": "assets/img/two-scientists-1600.jpg",
+      "bytes": 112734,
+      "sha256": "6ea4428ebbbd2738e109883c9760150905262a01f9b52e02c18d4f279fa7c555"
+    },
+    {
+      "path": "assets/logo-horizontal-full-color.svg",
+      "bytes": 35628,
+      "sha256": "b3f8ea91b9f9db81855cd63fabc45c0c25aaafebb22847d4d41caa52a6dd2912"
+    },
+    {
+      "path": "assets/logo-horizontal-reversed-color.svg",
+      "bytes": 35560,
+      "sha256": "3217e756a60c621028e6821f733060359be7177fc4c87ea922e77edf90d8c851"
+    },
+    {
+      "path": "assets/logo-horizontal-reversed.png",
+      "bytes": 79808,
+      "sha256": "55ce61709a8e2a76af3c74c0a6e9535d8a19067ba09cec817a619f0a6d94fa08"
+    },
+    {
+      "path": "assets/logo-horizontal-white-mono.svg",
+      "bytes": 35628,
+      "sha256": "3a69548967dc47103afb56b8846f4a27a43c6da92172c304d95db6d3b6d8595b"
+    },
+    {
+      "path": "assets/logo-horizontal.png",
+      "bytes": 81848,
+      "sha256": "0bb7ddacc31ae3cf85f015cb02cdd24937b45d3bae2354c48f268d5ad93fdd33"
+    },
+    {
+      "path": "assets/logo-mark.png",
+      "bytes": 45573,
+      "sha256": "28d227ad8a263c91bb4f9e4e6789d8c5b794921de35565f41c662a2a1646b939"
+    },
+    {
+      "path": "assets/maskable-512.png",
+      "bytes": 29008,
+      "sha256": "4639798fb00b4cafcce2af55dd88490442da2a60b11222440f880ee0348255c8"
+    },
+    {
+      "path": "assets/og-default.png",
+      "bytes": 394337,
+      "sha256": "0fb22502a9579532ee1550a09fd8bd6114aa04c57b72fc298e31208794a71ec8"
+    },
+    {
+      "path": "consent-banner.js",
+      "bytes": 6395,
+      "sha256": "593a483593f5bdacf336a9ef226a7924d6a7742f574603ac331f9e49a5ee899f"
+    },
+    {
+      "path": "contact/index.html",
+      "bytes": 19411,
+      "sha256": "4f96d7010a4dcb7c6812a7003b2d4d90c2ab68b9a670cd5bb17c246128ca6ceb"
+    },
+    {
+      "path": "conversions.js",
+      "bytes": 2342,
+      "sha256": "6492ddb4b861bcb4aa8e578c678501b18adeaeb4d854d52d6b3bdc0e712ea4a0"
+    },
+    {
+      "path": "favicon.ico",
+      "bytes": 3831,
+      "sha256": "fa9949756b14101ca5f3cda0088e6ab0361f31b9b5512b9498095fa7f78d7cd4"
+    },
+    {
+      "path": "index.html",
+      "bytes": 63542,
+      "sha256": "2ccae94567f1340108726a4335d2ceaa1e580bcc54f1c78ee2f882149b9ba890"
+    },
+    {
+      "path": "insight/blog/a-better-spec-does-not-sell-an-instrument/index.html",
+      "bytes": 27289,
+      "sha256": "95a5611249daff2643243184bb38cbce5f7d39ee075f4856c4c192634d099d16"
+    },
+    {
+      "path": "insight/blog/how-a-small-team-runs-marketing/index.html",
+      "bytes": 23610,
+      "sha256": "952961d0af644234a9bb04812e73670e52e01667f9117178603679caa227bee0"
+    },
+    {
+      "path": "insight/blog/index.html",
+      "bytes": 22632,
+      "sha256": "e9266d80373cd2c8b7e0594570b9bdbe9121c4676dedff98241291a7cc251c8b"
+    },
+    {
+      "path": "insight/blog/pipeline-maths-for-capital-equipment/index.html",
+      "bytes": 21500,
+      "sha256": "d1cd50f44a433039e34c490486443cb74e51384d0db358953f73c1c19bee1336"
+    },
+    {
+      "path": "insight/blog/stop-explaining-the-science/index.html",
+      "bytes": 21289,
+      "sha256": "f6887658bbd53d451ee4674b9def8da34f6d1ff8339c52549763dd7a6413b671"
+    },
+    {
+      "path": "insight/blog/the-two-audiences-problem/index.html",
+      "bytes": 21292,
+      "sha256": "387a537255ac418d511e443f1cd8d0bd946c962bdeff7ea7f62be98916ac6a86"
+    },
+    {
+      "path": "insight/blog/what-ninety-days-actually-buys-you/index.html",
+      "bytes": 21480,
+      "sha256": "558fbbfc4ccc843461808f4d72db50196647c1a64af5dc3b8923454ff48c9f91"
+    },
+    {
+      "path": "insight/blog/who-actually-signs-the-purchase-order/index.html",
+      "bytes": 21629,
+      "sha256": "26ff1cc30c9a9f481be8c66de4f41b0a56f09faf54749c827211734141e1bb10"
+    },
+    {
+      "path": "insight/index.html",
+      "bytes": 19242,
+      "sha256": "824f61a4d0bc2dc2acad639ae9551a3c0f021332bad4f2a9de39316f6ab339bd"
+    },
+    {
+      "path": "insight/talks/index.html",
+      "bytes": 19864,
+      "sha256": "d671bc06b60a4233231e69e4b45c358e300dd91faf20a6ea6602ca1c9e33a792"
+    },
+    {
+      "path": "insight/white-papers/characterisation-data-investors-expect/index.html",
+      "bytes": 20237,
+      "sha256": "f233d441ee4a04cb1f2c89e5dbb5f006206e16809a5e64a643ce6b2b98cb1046"
+    },
+    {
+      "path": "insight/white-papers/choosing-a-particle-sizing-method/index.html",
+      "bytes": 21270,
+      "sha256": "97ada73d307620fc06b238411e6c5fd0c90084862554c1eb5804f111762793e1"
+    },
+    {
+      "path": "insight/white-papers/index.html",
+      "bytes": 20814,
+      "sha256": "84b61aca985185c0d5217de01aa23ab8029a8bb3c4bdd120462d7f52a08f1595"
+    },
+    {
+      "path": "insight/white-papers/instrumentation-for-an-early-stage-lab/index.html",
+      "bytes": 20555,
+      "sha256": "1123082fa69f38972e150061e96b80e2303041ade081aac2c36aaa89bc109f4d"
+    },
+    {
+      "path": "insight/white-papers/marketing-to-formulation-scientists/index.html",
+      "bytes": 20394,
+      "sha256": "99ec00a377f8571cc8a34637a8541c6c21e3d9e37cb92b52a4d987f52f7a26b7"
+    },
+    {
+      "path": "insight/white-papers/pipeline-with-a-long-sales-cycle/index.html",
+      "bytes": 20421,
+      "sha256": "da7fbb26f87334562038a2e009182878348415765827f421c85db4e6a17869ea"
+    },
+    {
+      "path": "insight/white-papers/positioning-against-an-incumbent/index.html",
+      "bytes": 20518,
+      "sha256": "32c805d0e7935d9e36b4ce3f63871a98a9e044fd10066f241f67eb71343e24d5"
+    },
+    {
+      "path": "privacy/index.html",
+      "bytes": 31462,
+      "sha256": "b74dc773b4dd818c6964bce04cee5963c13175c4adbd9e72df219283a83de3ac"
+    },
+    {
+      "path": "proof/index.html",
+      "bytes": 21412,
+      "sha256": "d3a209a789da2eb55f54500264c38af053ae6f2f8b61436b6bd694c8b8a501dc"
+    },
+    {
+      "path": "proof/reviews/index.html",
+      "bytes": 17569,
+      "sha256": "0761a1a2748481f7ee877dd56035ed55c42c235686b9300261c0e3febcd702f7"
+    },
+    {
+      "path": "robots.txt",
+      "bytes": 961,
+      "sha256": "46cd5ce5ba480c2b0bd89e93f766c3d89515a27a3b7b7ad3f5e629b29f0321d2"
+    },
+    {
+      "path": "services/brand-messaging/index.html",
+      "bytes": 23188,
+      "sha256": "cf73f1850a62c222da99f674f32ee6bd40cd757e7123a34072fcff298d5581ae"
+    },
+    {
+      "path": "services/content-development/index.html",
+      "bytes": 23453,
+      "sha256": "8d9643b7577b22d5032c9ae6f0d7c80a6410eb50bf4cb03bd4c99f75cd75772b"
+    },
+    {
+      "path": "services/digital-marketing/index.html",
+      "bytes": 26700,
+      "sha256": "0a240b0d38820278cff8d07e034c71ff97e1c300e2910c34b5ea6df97770db2d"
+    },
+    {
+      "path": "services/fractional-cmo/index.html",
+      "bytes": 24534,
+      "sha256": "db844caf66f61bd8103c031b3c17fdf488a3a381dc5e3d658b989ed9ef3da5a5"
+    },
+    {
+      "path": "services/index.html",
+      "bytes": 25231,
+      "sha256": "6e4f1fc69e9d077b8db66d2a8f0f8e01c8e1d677ad43e26fb60b71df9f5a5e9b"
+    },
+    {
+      "path": "services/market-research-positioning/index.html",
+      "bytes": 23465,
+      "sha256": "520ef2513f7d16abcae6e9d1f410261c705b39ea39d5f200ac61bf37c26fc709"
+    },
+    {
+      "path": "services/product-launch/index.html",
+      "bytes": 23420,
+      "sha256": "df932ab8b83b68bf3502617c45cbd9b37c3a5197e959187730dfd70a816bd51b"
+    },
+    {
+      "path": "services/sales-enablement/index.html",
+      "bytes": 23190,
+      "sha256": "2606c8417a0b739151e101968438a7a8ae851c7db92ddb4e19a0c5e1b05c80f9"
+    },
+    {
+      "path": "services/strategic-planning/index.html",
+      "bytes": 23554,
+      "sha256": "fcbb895ff1c96d4a749317a86e7c811a1ce83b35c97d86f3f7bff2b9506efbb7"
+    },
+    {
+      "path": "services/workshops-training/index.html",
+      "bytes": 23249,
+      "sha256": "0304181e1500e3c69422f93ae7402ffddaf25ffbfa7034654c103e1b87e324d5"
+    },
+    {
+      "path": "site.js",
+      "bytes": 956,
+      "sha256": "a074bf94017d5c52257e26755b8061eb9154f1dd3e99e7b024bb246bfd13d05b"
+    },
+    {
+      "path": "site.webmanifest",
+      "bytes": 534,
+      "sha256": "955070978b2ba4b0fd44da920dfc8d25baba277975da6864dc0c2b26100d9886"
+    },
+    {
+      "path": "sitemap.xml",
+      "bytes": 6108,
+      "sha256": "580958bb4e9dfa9096fa41d1f2c2e8f9c4aa36b5bafa3e4989658fa17ddbddd3"
+    },
+    {
+      "path": "startup-marketing-challenges/index.html",
+      "bytes": 28642,
+      "sha256": "592902be513b0296c3c4de062ef5e31366bbf3fb15b78f19c84f97ddd3533760"
+    },
+    {
+      "path": "styles.css",
+      "bytes": 27654,
+      "sha256": "fca7386ec2f89c647d96fe9e7e79ef2eb3c629e30442763080f7bbad7a1f887a"
+    },
+    {
+      "path": "terms/index.html",
+      "bytes": 25618,
+      "sha256": "a3f6fb18c6dac38096f7899095b2618213b893fabf608414248aaffd18cb079a"
+    },
+    {
+      "path": "thank-you/index.html",
+      "bytes": 14801,
+      "sha256": "df6bc69d6dc8077a002dd376551dd41f54d616deb22bf6e21c276e5e7bfd50b0"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2026-11-14",
+      "title": "Self-hosted Gotham and Amsterdam fonts; Google Fonts removed",
+      "summary": "The site is now set in the brand typefaces, Gotham (Book, Medium, Bold) and Amsterdam One, served from assets/fonts/ as Latin-subset WOFF2 files instead of Montserrat and Yellowtail from Google Fonts. Every page drops the Google Fonts links and preloads Gotham Book. Customer-voice lines and quote marks were retuned for Amsterdam (size, line height, quote-mark position). The Privacy Policy no longer describes Google Fonts (Web fonts subsection, processor list, cookie table) and its effective date is now 14 November 2026. Remaining British spellings were converted (Recognize, skeptical, Anonymized) and \"adverts\" is now \"ads\", including the cookie banner. URLs and slugs are unchanged.",
+      "files": [
+        "404.html",
+        "90-days-to-market/index.html",
+        "about/index.html",
+        "assets/fonts/amsterdam-one.woff2",
+        "assets/fonts/gotham-bold.woff2",
+        "assets/fonts/gotham-book.woff2",
+        "assets/fonts/gotham-medium.woff2",
+        "consent-banner.js",
+        "contact/index.html",
+        "index.html",
+        "insight/blog/a-better-spec-does-not-sell-an-instrument/index.html",
+        "insight/blog/index.html",
+        "insight/blog/pipeline-maths-for-capital-equipment/index.html",
+        "insight/blog/stop-explaining-the-science/index.html",
+        "insight/blog/the-two-audiences-problem/index.html",
+        "insight/blog/what-ninety-days-actually-buys-you/index.html",
+        "insight/blog/who-actually-signs-the-purchase-order/index.html",
+        "insight/index.html",
+        "insight/talks/index.html",
+        "insight/white-papers/characterisation-data-investors-expect/index.html",
+        "insight/white-papers/choosing-a-particle-sizing-method/index.html",
+        "insight/white-papers/index.html",
+        "insight/white-papers/instrumentation-for-an-early-stage-lab/index.html",
+        "insight/white-papers/marketing-to-formulation-scientists/index.html",
+        "insight/white-papers/pipeline-with-a-long-sales-cycle/index.html",
+        "insight/white-papers/positioning-against-an-incumbent/index.html",
+        "privacy/index.html",
+        "proof/index.html",
+        "proof/reviews/index.html",
+        "services/brand-messaging/index.html",
+        "services/content-development/index.html",
+        "services/digital-marketing/index.html",
+        "services/fractional-cmo/index.html",
+        "services/index.html",
+        "services/market-research-positioning/index.html",
+        "services/product-launch/index.html",
+        "services/sales-enablement/index.html",
+        "services/strategic-planning/index.html",
+        "services/workshops-training/index.html",
+        "startup-marketing-challenges/index.html",
+        "styles.css",
+        "terms/index.html",
+        "thank-you/index.html"
+      ]
+    },
+    {
+      "date": "2026-11-14",
+      "title": "Oxford comma and numeral conventions applied",
+      "summary": "Lists of three or more now use the serial (Oxford) comma, and numbers follow the brand book: one through nine spelled out, 10 and up as numerals (for example 18 years, 30 minutes, 90 days, 12-week). Legal pages (Privacy, Terms) were left as written. URLs and slugs are unchanged.",
+      "files": [
+        "404.html",
+        "index.html",
+        "thank-you/index.html",
+        "services/index.html",
+        "services/strategic-planning/index.html",
+        "services/workshops-training/index.html",
+        "services/digital-marketing/index.html",
+        "services/brand-messaging/index.html",
+        "services/sales-enablement/index.html",
+        "services/market-research-positioning/index.html",
+        "services/product-launch/index.html",
+        "services/fractional-cmo/index.html",
+        "services/content-development/index.html",
+        "startup-marketing-challenges/index.html",
+        "contact/index.html",
+        "insight/index.html",
+        "insight/talks/index.html",
+        "insight/blog/index.html",
+        "insight/blog/pipeline-maths-for-capital-equipment/index.html",
+        "insight/blog/what-ninety-days-actually-buys-you/index.html",
+        "insight/blog/who-actually-signs-the-purchase-order/index.html",
+        "insight/blog/a-better-spec-does-not-sell-an-instrument/index.html",
+        "insight/blog/stop-explaining-the-science/index.html",
+        "insight/blog/the-two-audiences-problem/index.html",
+        "insight/white-papers/index.html",
+        "insight/white-papers/marketing-to-formulation-scientists/index.html",
+        "insight/white-papers/instrumentation-for-an-early-stage-lab/index.html",
+        "insight/white-papers/positioning-against-an-incumbent/index.html",
+        "insight/white-papers/choosing-a-particle-sizing-method/index.html",
+        "insight/white-papers/pipeline-with-a-long-sales-cycle/index.html",
+        "insight/white-papers/characterisation-data-investors-expect/index.html",
+        "proof/index.html",
+        "proof/reviews/index.html",
+        "about/index.html",
+        "90-days-to-market/index.html"
+      ]
+    },
+    {
+      "date": "2026-11-14",
+      "title": "Site voice moved to the brand book \"we\" voice, with US spelling",
+      "summary": "First-person singular copy (I, me, my) is now company voice (we, us, our) across every page, including FAQ answers, JSON-LD, and meta descriptions. Personal-experience claims became team claims, \"one practitioner\" wording became team wording, client quotes and visitor-voice questions were left as written, and British spellings were converted to US. URLs and slugs are unchanged.",
+      "files": [
+        "404.html",
+        "90-days-to-market/index.html",
+        "about/index.html",
+        "contact/index.html",
+        "index.html",
+        "insight/blog/a-better-spec-does-not-sell-an-instrument/index.html",
+        "insight/blog/index.html",
+        "insight/blog/pipeline-maths-for-capital-equipment/index.html",
+        "insight/blog/stop-explaining-the-science/index.html",
+        "insight/blog/the-two-audiences-problem/index.html",
+        "insight/blog/what-ninety-days-actually-buys-you/index.html",
+        "insight/blog/who-actually-signs-the-purchase-order/index.html",
+        "insight/index.html",
+        "insight/talks/index.html",
+        "insight/white-papers/characterisation-data-investors-expect/index.html",
+        "insight/white-papers/choosing-a-particle-sizing-method/index.html",
+        "insight/white-papers/index.html",
+        "insight/white-papers/instrumentation-for-an-early-stage-lab/index.html",
+        "insight/white-papers/marketing-to-formulation-scientists/index.html",
+        "insight/white-papers/pipeline-with-a-long-sales-cycle/index.html",
+        "insight/white-papers/positioning-against-an-incumbent/index.html",
+        "privacy/index.html",
+        "proof/index.html",
+        "proof/reviews/index.html",
+        "services/brand-messaging/index.html",
+        "services/content-development/index.html",
+        "services/digital-marketing/index.html",
+        "services/fractional-cmo/index.html",
+        "services/index.html",
+        "services/market-research-positioning/index.html",
+        "services/product-launch/index.html",
+        "services/sales-enablement/index.html",
+        "services/strategic-planning/index.html",
+        "services/workshops-training/index.html",
+        "startup-marketing-challenges/index.html",
+        "terms/index.html",
+        "thank-you/index.html"
+      ]
+    },
+    {
+      "date": "2026-11-14",
+      "title": "Simplified favicon for browser tabs",
+      "summary": "The 16 px and 32 px favicons now use a simplified cut of the reversed-colour mark: the same S-shaped curve drawn with 12 or 13 larger, solid dots instead of 36, so it reads in a browser tab. favicon.ico carries the new 16 and 32 px images and the full mark at 48 px. Larger icons are unchanged.",
+      "files": [
+        "assets/favicon-16.png",
+        "assets/favicon-32.png",
+        "favicon.ico"
+      ]
+    },
+    {
+      "date": "2026-11-14",
+      "title": "Home FAQ: \"What technical areas do you cover?\" rewritten",
+      "summary": "The answer now gives a general summary of the technical areas covered and what that means for clients, then states the background in chemistry and biochemistry and a career mainly in the pharmaceutical, biopharmaceutical and food technology sectors. Updated in both the visible FAQ and the search-engine (FAQPage) version.",
+      "files": [
+        "index.html"
+      ]
+    },
+    {
+      "date": "2026-11-14",
+      "title": "New service icons, digital marketing icon and email-signature icons",
+      "summary": "Drew the missing brand artwork in the Marketing Analytx style (1.5px line, burgundy-700 with teal-600 accents). styles.css now points the .bicon classes at a simple 8-icon row sprite (34px and 46px cells) and the INTERIM rule that hid the icons was removed. Added three 28x28 email icons (phone, mail, globe); they must also be uploaded to marketinganalytx.com/assets/email/.",
+      "files": [
+        "styles.css",
+        "assets/img/brand-icons-set.svg",
+        "assets/icons/digital-marketing.svg",
+        "assets/email/icon-phone.png",
+        "assets/email/icon-mail.png",
+        "assets/email/icon-globe.png"
+      ]
+    },
+    {
+      "date": "2026-11-06",
+      "title": "White-paper download cards: new note, Contact us button removed",
+      "summary": "On all six white-paper pages, the note above the download form now reads \"Please enter your details to receive a copy of this white paper. See Privacy Policy.\" with Privacy Policy linked to /privacy/ as before. The Contact us button under the form was removed; Book a call stays.",
+      "files": [
+        "insight/white-papers/characterisation-data-investors-expect/index.html",
+        "insight/white-papers/choosing-a-particle-sizing-method/index.html",
+        "insight/white-papers/instrumentation-for-an-early-stage-lab/index.html",
+        "insight/white-papers/marketing-to-formulation-scientists/index.html",
+        "insight/white-papers/pipeline-with-a-long-sales-cycle/index.html",
+        "insight/white-papers/positioning-against-an-incumbent/index.html"
+      ]
+    },
+    {
+      "date": "2026-11-04",
+      "title": "Service names on the nine service cards now teal",
+      "summary": "On Your first 12 months and the Services overview, the service name at the bottom of each of the nine cards changed from burgundy (#7e2040) to teal-700 (#166872), so each card mixes burgundy, grey and teal. Contrast stays above 6:1.",
+      "files": [
+        "startup-marketing-challenges/index.html",
+        "services/index.html"
+      ]
+    },
+    {
+      "date": "2026-11-04",
+      "title": "Your first 12 months: quote panel cut to one line",
+      "summary": "The pink quote panel on Your first 12 months now holds only \"I'm overwhelmed and I need help with marketing.\", set larger than the box like the home page panel. The other two lines were removed, and the caption now reads \"Something founders tell us on a first call.\" (was \"Things founders say on a first call.\").",
+      "files": [
+        "startup-marketing-challenges/index.html"
+      ]
+    },
+    {
+      "date": "2026-11-03",
+      "title": "Home page quote panel cut to one line, set larger than its box",
+      "summary": "The pink \"Sound familiar?\" panel on the home page now holds only \"I'm overwhelmed and I need help with marketing.\" The other two lines were removed. The line is set much larger (up to 76 px) and runs past the left and right edges of the pink box, with the oversized quote mark still spilling over the top-left corner.",
+      "files": [
+        "index.html",
+        "styles.css"
+      ]
+    },
+    {
+      "date": "2026-11-03",
+      "title": "\"Whatever it is you build\" on the home page",
+      "summary": "In the home page's \"Two audiences\" section, \"If you build instrumentation, the question is…\" now reads \"Whatever it is you build, the question is…\". The rest of the sentence is unchanged.",
+      "files": [
+        "index.html"
+      ]
+    },
+    {
+      "date": "2026-11-03",
+      "title": "One oversized quote mark on every quote box",
+      "summary": "The pink customer-voice panels (home page and Your first 12 months) and the client review cards (Client reviews) now show one large script opening quote mark that spills over each box's top-left corner, in place of the small opening and closing marks on every line. The panels got a little extra top padding and the review cards a little extra space above them so the mark never touches the text.",
+      "files": [
+        "styles.css"
+      ]
+    },
+    {
+      "date": "2026-11-03",
+      "title": "Rewrote the home page's market paragraph",
+      "summary": "The hero paragraph about working across the wider scientific world and the four \"know your…\" fundamentals is replaced by three paragraphs (Matt's copy): the markets served (biotech startups and analytical instrumentation, from concept to acquisition and beyond), why pipeline stalls even when teams know the fundamentals, and how buyers' digital behaviour shows when they're ready. It ends \"That's not luck. That's strategy.\"",
+      "files": [
+        "index.html"
+      ]
+    },
+    {
+      "date": "2026-11-03",
+      "title": "Rewrote the home page's \"As the name suggests\" paragraph",
+      "summary": "The hero paragraph that said Marketing Analytx started life in particle sizing now describes its approach: data first, scientific rigour, and a combination of the client's own knowledge, eighteen years in the industry, and AI-driven market intelligence. The next paragraph's opening changed from \"Since then the company has grown to span\" to \"That approach works across\" so it follows on.",
+      "files": [
+        "index.html"
+      ]
+    },
+    {
+      "date": "2026-11-03",
+      "title": "New home page heading and eyebrow",
+      "summary": "The home page hero heading now reads \"Marketing Analytx – A new kind of Marketing Partner\" on two lines (was \"Marketing Analytx is a new kind of marketing partner\"). The small label above it now reads \"Fractional CMO and Marketing\" in teal (was \"Fractional CMO · Life science\" in pink).",
+      "files": [
+        "index.html"
+      ]
+    },
+    {
+      "date": "2026-11-03",
+      "title": "Mobile menu scrolls on its own",
+      "summary": "On phones and narrow windows the open menu was taller than the screen, and scrolling moved the page behind it, so the lower links couldn't be reached. The menu now scrolls inside itself, and the page stays still while it's open. Desktop navigation is unchanged.",
+      "files": [
+        "styles.css"
+      ]
+    },
+    {
+      "date": "2026-11-03",
+      "title": "Fixed the Digital Marketing page's structured data",
+      "summary": "The service description in the page's structured data had HTML (a paragraph break) copied into it, so search engines couldn't read any of the page's schema. It's now plain text, matching the visible intro. Nothing visible on the page changed.",
+      "files": [
+        "services/digital-marketing/index.html"
+      ]
+    },
+    {
+      "date": "2026-11-03",
+      "title": "First copy stored, with the X account added",
+      "summary": "Stored all 81 site files from the Marketing-Analytx-Website folder. This version links the footer X icon to x.com/marketanalytx on all 37 pages, adds the X profile to each page's structured data (sameAs, next to LinkedIn) and adds a twitter:site @marketanalytx tag.",
+      "files": [
+        "index.html",
+        "about/index.html",
+        "contact/index.html",
+        "90-days-to-market/index.html",
+        "startup-marketing-challenges/index.html",
+        "services/index.html",
+        "services/brand-messaging/index.html",
+        "services/content-development/index.html",
+        "services/digital-marketing/index.html",
+        "services/fractional-cmo/index.html",
+        "services/market-research-positioning/index.html",
+        "services/product-launch/index.html",
+        "services/sales-enablement/index.html",
+        "services/strategic-planning/index.html",
+        "services/workshops-training/index.html",
+        "insight/index.html",
+        "insight/talks/index.html",
+        "insight/blog/index.html",
+        "insight/blog/a-better-spec-does-not-sell-an-instrument/index.html",
+        "insight/blog/pipeline-maths-for-capital-equipment/index.html",
+        "insight/blog/stop-explaining-the-science/index.html",
+        "insight/blog/the-two-audiences-problem/index.html",
+        "insight/blog/what-ninety-days-actually-buys-you/index.html",
+        "insight/blog/who-actually-signs-the-purchase-order/index.html",
+        "insight/white-papers/index.html",
+        "insight/white-papers/characterisation-data-investors-expect/index.html",
+        "insight/white-papers/choosing-a-particle-sizing-method/index.html",
+        "insight/white-papers/instrumentation-for-an-early-stage-lab/index.html",
+        "insight/white-papers/marketing-to-formulation-scientists/index.html",
+        "insight/white-papers/pipeline-with-a-long-sales-cycle/index.html",
+        "insight/white-papers/positioning-against-an-incumbent/index.html",
+        "proof/index.html",
+        "proof/reviews/index.html",
+        "privacy/index.html",
+        "terms/index.html",
+        "thank-you/index.html",
+        "404.html"
+      ]
+    },
+    {
+      "date": "2026-11-23",
+      "title": "Footer social links cleaned up; malformed image URL fixed; how-to post added",
+      "summary": "Removed the TikTok and Facebook footer links from all pages. Reddit, YouTube and Instagram stay as placeholder links until accounts exist. Fixed a malformed og:image and twitter:image URL on the better-spec post (marketinganalytx.com../../../ to marketinganalytx.com/). Added the standalone how-to post and its hero images, and refreshed the sitemap hash.",
+      "files": [
+        "404.html",
+        "90-days-to-market/index.html",
+        "about/index.html",
+        "contact/index.html",
+        "index.html",
+        "insight/blog/a-better-spec-does-not-sell-an-instrument/index.html",
+        "insight/blog/how-a-small-team-runs-marketing/index.html",
+        "insight/blog/index.html",
+        "insight/blog/pipeline-maths-for-capital-equipment/index.html",
+        "insight/blog/stop-explaining-the-science/index.html",
+        "insight/blog/the-two-audiences-problem/index.html",
+        "insight/blog/what-ninety-days-actually-buys-you/index.html",
+        "insight/blog/who-actually-signs-the-purchase-order/index.html",
+        "insight/index.html",
+        "insight/talks/index.html",
+        "insight/white-papers/characterisation-data-investors-expect/index.html",
+        "insight/white-papers/choosing-a-particle-sizing-method/index.html",
+        "insight/white-papers/index.html",
+        "insight/white-papers/instrumentation-for-an-early-stage-lab/index.html",
+        "insight/white-papers/marketing-to-formulation-scientists/index.html",
+        "insight/white-papers/pipeline-with-a-long-sales-cycle/index.html",
+        "insight/white-papers/positioning-against-an-incumbent/index.html",
+        "privacy/index.html",
+        "proof/index.html",
+        "proof/reviews/index.html",
+        "services/brand-messaging/index.html",
+        "services/content-development/index.html",
+        "services/digital-marketing/index.html",
+        "services/fractional-cmo/index.html",
+        "services/index.html",
+        "services/market-research-positioning/index.html",
+        "services/product-launch/index.html",
+        "services/sales-enablement/index.html",
+        "services/strategic-planning/index.html",
+        "services/workshops-training/index.html",
+        "startup-marketing-challenges/index.html",
+        "terms/index.html",
+        "thank-you/index.html",
+        "sitemap.xml",
+        "assets/img/blog/how-a-small-team-runs-marketing-hero-1000.jpg",
+        "assets/img/blog/how-a-small-team-runs-marketing-hero-2000.jpg"
+      ]
+    },
+    {
+      "date": "2026-11-23",
+      "title": "Booking link updated",
+      "summary": "Replaced the Outlook booking link with the Microsoft Bookings link on every page that offers a booking. The Particle Analytx name stays because it is the name registered with Microsoft 365.",
+      "files": [
+        "404.html",
+        "90-days-to-market/index.html",
+        "about/index.html",
+        "contact/index.html",
+        "index.html",
+        "insight/blog/a-better-spec-does-not-sell-an-instrument/index.html",
+        "insight/blog/how-a-small-team-runs-marketing/index.html",
+        "insight/blog/index.html",
+        "insight/blog/pipeline-maths-for-capital-equipment/index.html",
+        "insight/blog/stop-explaining-the-science/index.html",
+        "insight/blog/the-two-audiences-problem/index.html",
+        "insight/blog/what-ninety-days-actually-buys-you/index.html",
+        "insight/blog/who-actually-signs-the-purchase-order/index.html",
+        "insight/index.html",
+        "insight/talks/index.html",
+        "insight/white-papers/characterisation-data-investors-expect/index.html",
+        "insight/white-papers/choosing-a-particle-sizing-method/index.html",
+        "insight/white-papers/index.html",
+        "insight/white-papers/instrumentation-for-an-early-stage-lab/index.html",
+        "insight/white-papers/marketing-to-formulation-scientists/index.html",
+        "insight/white-papers/pipeline-with-a-long-sales-cycle/index.html",
+        "insight/white-papers/positioning-against-an-incumbent/index.html",
+        "privacy/index.html",
+        "proof/index.html",
+        "proof/reviews/index.html",
+        "services/brand-messaging/index.html",
+        "services/content-development/index.html",
+        "services/digital-marketing/index.html",
+        "services/fractional-cmo/index.html",
+        "services/index.html",
+        "services/market-research-positioning/index.html",
+        "services/product-launch/index.html",
+        "services/sales-enablement/index.html",
+        "services/strategic-planning/index.html",
+        "services/workshops-training/index.html",
+        "startup-marketing-challenges/index.html",
+        "terms/index.html",
+        "thank-you/index.html"
+      ]
+    }
+  ]
+}
