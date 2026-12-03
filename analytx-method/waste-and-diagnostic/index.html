@@ -28,92 +28,75 @@
   </div>
 </section>
 
-<!-- ═══ Section 2.2: TIMWOODS Hover-Card Widget ═══ -->
+<!-- ═══ Section 2.2: TIMWOODS Interactive Matrix Widget ═══ -->
 <section class="sect">
   <div class="wrap">
 
+    <div style="text-align:center;margin-bottom:40px">
+      <span class="eyebrow">The TIMWOODS taxonomy</span>
+      <h2 class="h2 mt2">The 8 Wastes of Marketing Operations</h2>
+      <p class="mute mt1" style="max-width:56ch;margin-left:auto;margin-right:auto">Hover, focus, or click any card to inspect its friction point, Analytx Method lever, and governing performance metrics.</p>
+    </div>
+
     <div class="timwoods-widget">
-      <div style="text-align:center;margin-bottom:40px">
-        <span class="eyebrow">The TIMWOODS taxonomy</span>
-        <h2 class="h2 mt2">The 8 Wastes of Marketing Operations</h2>
-        <p class="mute mt1" style="max-width:56ch;margin-left:auto;margin-right:auto">Hover over any category to discover how the Analytx Method converts operational waste into campaign velocity.</p>
+
+      <!-- KPI Benchmark Strip -->
+      <div class="tw-kpi-strip" aria-label="Operational Flow Benchmarks">
+        <div class="tw-kpi">
+          <span class="tw-kpi-label">Unoptimized Baseline</span>
+          <div class="tw-kpi-row">
+            <span class="tw-kpi-value">&lt; 5% PCE</span>
+            <span class="tw-kpi-delta tw-kpi-delta--friction">&gt; 95% Queue Delay</span>
+          </div>
+          <span class="tw-kpi-note">Process Cycle Efficiency = ΣPT ÷ LT across fragmented handoffs</span>
+        </div>
+        <div class="tw-kpi">
+          <span class="tw-kpi-label">Lean Target State</span>
+          <div class="tw-kpi-row">
+            <span class="tw-kpi-value">≥ 25% PCE</span>
+            <span class="tw-kpi-delta tw-kpi-delta--positive">Pull + WIP Limits</span>
+          </div>
+          <span class="tw-kpi-note">Achieved by removing wait queues and enforcing rolled %C&amp;A gates</span>
+        </div>
+        <div class="tw-kpi">
+          <span class="tw-kpi-label">Hybrid Stage Compression</span>
+          <div class="tw-kpi-row">
+            <span class="tw-kpi-value">−27.6% LT</span>
+            <span class="tw-kpi-delta tw-kpi-delta--metric">Parallel Stages</span>
+          </div>
+          <span class="tw-kpi-note">Time-to-market reduction by overlapping Stages 3–4 and Stages 4–5</span>
+        </div>
       </div>
 
-      <div class="timwoods-grid">
-
-        <!-- T -->
-        <div class="timwoods-card">
-          <div>
-            <div class="timwoods-card-header"><div class="timwoods-letter-badge">T</div><h4 class="timwoods-title">Transport</h4></div>
-            <div class="timwoods-symptom"><span class="timwoods-symptom-label">Marketing Friction</span>Digital assets shuffled across incompatible cloud repositories and fragmented agency handoffs.</div>
-          </div>
-          <div class="timwoods-solution"><span class="timwoods-solution-label">Analytx Solution</span>Unified Asset Repository and Single-Point Intake Workflows to eliminate handoff lag.</div>
+      <!-- Filter and Display Controls -->
+      <div class="tw-controls" aria-label="Matrix Filters and Display Controls">
+        <div class="tw-filter-group" role="group" aria-label="Filter by waste category">
+          <button type="button" class="tw-filter-btn" data-filter="all" aria-pressed="true" onclick="twSetFilter('all')">All 8 Wastes</button>
+          <button type="button" class="tw-filter-btn" data-filter="flow" aria-pressed="false" onclick="twSetFilter('flow')">Flow &amp; Queues</button>
+          <button type="button" class="tw-filter-btn" data-filter="scope" aria-pressed="false" onclick="twSetFilter('scope')">Volume &amp; Scope</button>
+          <button type="button" class="tw-filter-btn" data-filter="quality" aria-pressed="false" onclick="twSetFilter('quality')">Quality &amp; Capability</button>
         </div>
-
-        <!-- I -->
-        <div class="timwoods-card">
-          <div>
-            <div class="timwoods-card-header"><div class="timwoods-letter-badge">I</div><h4 class="timwoods-title">Inventory</h4></div>
-            <div class="timwoods-symptom"><span class="timwoods-symptom-label">Marketing Friction</span>Unapproved copy, dormant briefs, and abandoned whitepapers accumulating in asset queues.</div>
-          </div>
-          <div class="timwoods-solution"><span class="timwoods-solution-label">Analytx Solution</span>Work-in-Progress (WIP) Caps to prevent queue accumulation and team burnout.</div>
+        <div class="tw-action-group">
+          <span id="tw-pinned-status" class="tw-status-readout">0 Pinned</span>
+          <button type="button" id="tw-reveal-btn" class="tw-action-btn" aria-pressed="false" onclick="twToggleRevealAll()">Reveal All Cards</button>
         </div>
-
-        <!-- M -->
-        <div class="timwoods-card">
-          <div>
-            <div class="timwoods-card-header"><div class="timwoods-letter-badge">M</div><h4 class="timwoods-title">Motion</h4></div>
-            <div class="timwoods-symptom"><span class="timwoods-symptom-label">Marketing Friction</span>Endless status update meetings, repetitive email threads, and fragmented chat channels.</div>
-          </div>
-          <div class="timwoods-solution"><span class="timwoods-solution-label">Analytx Solution</span>Visual Kanban Boards and 15-Min Standups for real-time workflow transparency.</div>
-        </div>
-
-        <!-- W -->
-        <div class="timwoods-card">
-          <div>
-            <div class="timwoods-card-header"><div class="timwoods-letter-badge">W</div><h4 class="timwoods-title">Waiting</h4></div>
-            <div class="timwoods-symptom"><span class="timwoods-symptom-label">Marketing Friction</span>Deliverables sitting idle in multi-tiered management, legal, and brand review queues.</div>
-          </div>
-          <div class="timwoods-solution"><span class="timwoods-solution-label">Analytx Solution</span>Embedded Compliance Reviews integrated directly into 2-week sprint cycles.</div>
-        </div>
-
-        <!-- O (Overproduction) -->
-        <div class="timwoods-card">
-          <div>
-            <div class="timwoods-card-header"><div class="timwoods-letter-badge">O</div><h4 class="timwoods-title">Overproduction</h4></div>
-            <div class="timwoods-symptom"><span class="timwoods-symptom-label">Marketing Friction</span>Creating large "Big Bang" campaigns or excessive content variants without verified demand.</div>
-          </div>
-          <div class="timwoods-solution"><span class="timwoods-solution-label">Analytx Solution</span>Minimum Viable Campaigns (MVC) to test small hypotheses before scaling resources.</div>
-        </div>
-
-        <!-- O (Over-processing) -->
-        <div class="timwoods-card">
-          <div>
-            <div class="timwoods-card-header"><div class="timwoods-letter-badge">O</div><h4 class="timwoods-title">Over-processing</h4></div>
-            <div class="timwoods-symptom"><span class="timwoods-symptom-label">Marketing Friction</span>Hyper-complex visual polishes or over-engineered attribution models with zero ROI lift.</div>
-          </div>
-          <div class="timwoods-solution"><span class="timwoods-solution-label">Analytx Solution</span>Scope Stripping and "Good Enough to Test" mindset focused on rapid deployment.</div>
-        </div>
-
-        <!-- D -->
-        <div class="timwoods-card">
-          <div>
-            <div class="timwoods-card-header"><div class="timwoods-letter-badge">D</div><h4 class="timwoods-title">Defects</h4></div>
-            <div class="timwoods-symptom"><span class="timwoods-symptom-label">Marketing Friction</span>Broken conversion pathways, incorrect segment targeting, or copy errors requiring rework.</div>
-          </div>
-          <div class="timwoods-solution"><span class="timwoods-solution-label">Analytx Solution</span>Standardized Launch Checklists and Automated Audits to verify tracking before release.</div>
-        </div>
-
-        <!-- S -->
-        <div class="timwoods-card">
-          <div>
-            <div class="timwoods-card-header"><div class="timwoods-letter-badge">S</div><h4 class="timwoods-title">Skills</h4></div>
-            <div class="timwoods-symptom"><span class="timwoods-symptom-label">Marketing Friction</span>High-value strategists, writers, and analysts bogged down in manual admin and tracking tasks.</div>
-          </div>
-          <div class="timwoods-solution"><span class="timwoods-solution-label">Analytx Solution</span>Cross-Functional Squad Roles and MarTech Automation to free specialists for strategy.</div>
-        </div>
-
       </div>
+
+      <!-- Card Grid (JS-rendered) -->
+      <div class="tw-matrix-shell" aria-label="TIMWOODS 8-Card Interactive Matrix">
+        <div id="tw-matrix-grid" class="tw-matrix-grid"></div>
+      </div>
+
+      <!-- Footer Legend -->
+      <div class="tw-matrix-footer">
+        <p>Grounded in Lean Six Sigma Value Stream Mapping (Rother &amp; Shook; CheckFlow %C&amp;A), 5th-Generation Stage-Gate (Cooper), Agile Marketing Navigator, and Strategic Architecture of Marketing Product Development.</p>
+        <div class="tw-legend-row" aria-label="Card Reveal Legend">
+          <span class="tw-legend-item"><span class="tw-legend-swatch tw-legend-swatch--friction"></span>Friction Point</span>
+          <span class="tw-legend-item"><span class="tw-legend-swatch tw-legend-swatch--lever"></span>Analytx Lever</span>
+          <span class="tw-legend-item"><span class="tw-legend-swatch tw-legend-swatch--metric"></span>Key Metrics</span>
+        </div>
+      </div>
+
     </div>
   </div>
 </section>
@@ -294,6 +277,99 @@
 <script src="/consent-banner.js" data-privacy-url="/privacy/" defer></script>
 <script src="/site.js" defer></script>
 <script src="/conversions.js" defer></script>
+<script>
+/* TIMWOODS Interactive Matrix */
+(function(){
+  var WASTES=[
+    {id:'transport',letter:'T',index:'01 / 08',name:'Transport',cluster:'flow',clusterLabel:'Flow & Queues',
+     summary:'Digital assets shuttled across incompatible repositories and external agency handoffs.',
+     anchorLabel:'Baseline PCE',anchorValue:'< 5% → ≥ 25%',
+     friction:'Digital assets are shuffled across incompatible cloud repositories, disconnected MarTech tools, and external agency handoffs, causing version loss and redundant re-uploads.',
+     leverTitle:'Unified Asset Flow & Explicit Boundaries',
+     leverBody:'Consolidate repositories into one source of truth and define clear handoff contracts between predictive gates and agile squads.',
+     metrics:[{label:'Process Cycle Efficiency',formula:'(ΣPT ÷ LT) × 100%'},{label:'Handoff Queue Latency',formula:'Target: 0 duplicate transfers'}],
+     icon:'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/><path d="M5 6v12"/></svg>'},
+    {id:'inventory',letter:'I',index:'02 / 08',name:'Inventory',cluster:'flow',clusterLabel:'Flow & Queues',
+     summary:'Unreleased campaign copy, stagnant creative drafts, and mismanaged backlog queues.',
+     anchorLabel:'WIP Cap',anchorValue:'10 → 8 Items',
+     friction:'Unreleased campaign copy, creative drafts, and abandoned whitepapers pile up in asset libraries and bloated backlogs, hiding defects and stalling capital.',
+     leverTitle:'Kanban Pull System & Strict WIP Limits',
+     leverBody:'Cap active Work-In-Progress items (e.g., tightening WIP from 10 down to 8) and maintain a rolling weekly backlog instead of large batch queues.',
+     metrics:[{label:'WIP Concentration',formula:'Σ Unfinished Tasks'},{label:'Queue Wait (Little\'s Law)',formula:'Queue ÷ Throughput'}],
+     icon:'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="4" rx="1"/><rect x="3" y="10" width="18" height="4" rx="1"/><rect x="3" y="16" width="12" height="4" rx="1"/></svg>'},
+    {id:'motion',letter:'M',index:'03 / 08',name:'Motion',cluster:'flow',clusterLabel:'Flow & Queues',
+     summary:'Redundant status meetings, repetitive email threads, and constant task-switching.',
+     anchorLabel:'Daily Sync',anchorValue:'15-Min Huddle',
+     friction:'Redundant status update meetings, repetitive email chains, file-searching, and multi-project task switching drain creative focus without advancing launch readiness.',
+     leverTitle:'Shortened Ceremonies & Role Pairing',
+     leverBody:'Replace status chains with 15-minute Daily Huddles and pair writers with designers concurrently rather than running sequential assembly lines.',
+     metrics:[{label:'Cycle Time (CT)',formula:'Complete − In-Progress'},{label:'Sprint Cadence',formula:'1–4 Week Timeboxes'}],
+     icon:'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17l5-5-5-5"/><path d="M12 17l5-5-5-5"/><path d="M20 7v10"/></svg>'},
+    {id:'waiting',letter:'W',index:'04 / 08',name:'Waiting',cluster:'flow',clusterLabel:'Flow & Queues',
+     summary:'Deliverables stalled in multi-tiered brand, management, and legal approval queues.',
+     anchorLabel:'Stage Overlap',anchorValue:'−27.6% Lead Time',
+     friction:'Creative deliverables sit idle in multi-tiered management, brand, and legal approval queues — causing over 95% of campaign lead time to evaporate in non-value delays.',
+     leverTitle:'Water-Scrum-Fall Gate Cadence & Parallelism',
+     leverBody:'Align every other sprint review as a gate-readiness check and overlap Stage-Gate phases so approvals never starve downstream execution.',
+     metrics:[{label:'Overlapped Stage Gain',formula:'−27.6% Time-to-Market'},{label:'Non-Value Queue Share',formula:'> 95% → < 75% Target'}],
+     icon:'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>'},
+    {id:'overproduction',letter:'O',index:'05 / 08',name:'Overproduction',cluster:'scope',clusterLabel:'Volume & Scope',
+     summary:'Generating high volumes of content and ad variants without verified customer demand.',
+     anchorLabel:'Demand Gate',anchorValue:'MVC Validation',
+     friction:'Teams produce high volumes of whitepapers, collateral, and ad variants based on static upfront predictions rather than validated audience interest or pull.',
+     leverTitle:'Minimum Viable Campaign (MVC) & Takt Pull',
+     leverBody:'Ship a stripped-back MVC (one landing page plus targeted ad set) through Build-Measure-Learn loops paced to real market Takt Time.',
+     metrics:[{label:'MVC ROAS',formula:'Attributable Rev ÷ Test Spend'},{label:'Takt Time',formula:'Avail Time ÷ Customer Demand'}],
+     icon:'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18"/><path d="M3 12h18"/><circle cx="12" cy="12" r="7"/></svg>'},
+    {id:'overprocessing',letter:'O',index:'06 / 08',name:'Over-processing',cluster:'scope',clusterLabel:'Volume & Scope',
+     summary:'Excessive design polishes and hyper-complex attribution yielding zero conversion lift.',
+     anchorLabel:'Outcome Check',anchorValue:'Adoption %',
+     friction:'Excessive design iterations, unnecessary video polishes, bloated reports, and over-engineered attribution models consume budget without lifting conversions.',
+     leverTitle:'Scope Stripping & Customer-Value Kaizen',
+     leverBody:'Filter every task by customer value — retaining only essential compliance steps — and simplify campaign architecture to maximize work not done.',
+     metrics:[{label:'Campaign Adoption',formula:'(Engaged ÷ Target) × 100%'},{label:'Value-Added Time',formula:'Isolate ΣPT vs. Polish'}],
+     icon:'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16"/><path d="M7 12h10"/><path d="M10 18h4"/></svg>'},
+    {id:'defects',letter:'D',index:'07 / 08',name:'Defects',cluster:'quality',clusterLabel:'Quality & Capability',
+     summary:'Broken conversion paths, tracking failures, and unaligned messaging forcing rework.',
+     anchorLabel:'Rolled %C&A',anchorValue:'66% → 89%',
+     friction:'Tracking failures, broken conversion paths, wrong segment criteria, and siloed product-marketing messaging cause emergency rework and drop feature adoption by 40%.',
+     leverTitle:'Pre-Budget QA Gates & PM-Marketing Synergy',
+     leverBody:'Verify attribution links before committing media spend, embed rapid early customer validation, and lock product positioning alongside engineering.',
+     metrics:[{label:'Rolled %C&A',formula:'∏ Step %C&A (Target ≥ 89%)'},{label:'Alignment Risk',formula:'−40% Adoption if Siloed'}],
+     icon:'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 16H3L12 3z"/><path d="M12 10v4"/><path d="M12 17h.01"/></svg>'},
+    {id:'skills',letter:'S',index:'08 / 08',name:'Skills Underutilization',cluster:'quality',clusterLabel:'Quality & Capability',
+     summary:'Specialized strategists, copywriters, and analysts trapped in manual tracking work.',
+     anchorLabel:'Throughput',anchorValue:'Items ÷ Sprint',
+     friction:'Specialized strategists, copywriters, and data analysts spend high-leverage hours on manual spreadsheet reporting and order-taking instead of strategic growth.',
+     leverTitle:'Cross-Functional Squads & Portfolio Focus',
+     leverBody:'Cull weak projects below the Productivity Index line to fully resource top initiatives, blend operational roles, and automate routine reporting.',
+     metrics:[{label:'Squad Throughput',formula:'Completed Items ÷ Sprint'},{label:'Constraint OEE',formula:'Avail × Perf × Quality'}],
+     icon:'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><path d="M3 19c0-3 2.7-5 6-5s6 2 6 5"/><path d="M16 11l2 2 4-4"/></svg>'}
+  ];
+  var activeCluster='all',revealAll=false,pinned=new Set();
+  function buildCard(w){
+    var mHtml=w.metrics.map(function(m){return '<li><span>'+m.label+'</span><span class="tw-metric-formula">'+m.formula+'</span></li>';}).join('');
+    return '<button type="button" class="tw-card" id="tw-'+w.id+'" data-id="'+w.id+'" data-cluster="'+w.cluster+'" aria-pressed="false" aria-label="'+w.letter+' — '+w.name+'. Activate to pin or inspect." onclick="twTogglePin(\''+w.id+'\')">'+'<div class="tw-card-inner">'+'<div class="tw-card-face tw-card-front">'+'<div class="tw-top-bar"><span class="tw-letter-badge">'+w.letter+'</span><div class="tw-meta-right"><span class="tw-cluster-tag">'+w.clusterLabel+'</span><span class="tw-waste-index">'+w.index+'</span></div></div>'+'<div class="tw-icon-row">'+w.icon+'<h3 class="tw-waste-title">'+w.name+'</h3></div>'+'<p class="tw-waste-summary">'+w.summary+'</p>'+'<div class="tw-front-footer"><div class="tw-anchor-metric"><span class="tw-anchor-metric-name">'+w.anchorLabel+'</span><span class="tw-anchor-metric-val">'+w.anchorValue+'</span></div><div class="tw-hover-prompt"><span>Inspect Friction &amp; Lever</span><span aria-hidden="true">→</span></div></div>'+'</div>'+'<div class="tw-card-face tw-card-reveal">'+'<div class="tw-reveal-header"><h3 class="tw-reveal-title">'+w.letter+' · '+w.name+'</h3><span class="tw-pin-indicator">Pin</span></div>'+'<div class="tw-reveal-sections">'+'<div class="tw-reveal-block tw-reveal-block--friction"><span class="tw-reveal-block-label tw-reveal-block-label--friction">Marketing Friction Point</span><p class="tw-reveal-block-text">'+w.friction+'</p></div>'+'<div class="tw-reveal-block tw-reveal-block--lever"><span class="tw-reveal-block-label tw-reveal-block-label--lever">Analytx Method Lever</span><p class="tw-reveal-block-text"><strong>'+w.leverTitle+':</strong> '+w.leverBody+'</p></div>'+'<div class="tw-reveal-block tw-reveal-block--metrics"><span class="tw-reveal-block-label tw-reveal-block-label--metrics">Key Performance Metrics</span><ul class="tw-metrics-list">'+mHtml+'</ul></div>'+'</div>'+'</div>'+'</div>'+'</button>';
+  }
+  function render(){var g=document.getElementById('tw-matrix-grid');if(!g)return;g.innerHTML=WASTES.map(buildCard).join('');sync();}
+  function sync(){
+    var g=document.getElementById('tw-matrix-grid');if(!g)return;
+    g.classList.toggle('is-all-revealed',revealAll);
+    g.querySelectorAll('.tw-card').forEach(function(c){
+      var id=c.dataset.id,cl=c.dataset.cluster,p=pinned.has(id),m=activeCluster==='all'||cl===activeCluster;
+      c.classList.toggle('is-pinned',p);c.classList.toggle('is-dimmed',!m);
+      c.setAttribute('aria-pressed',p?'true':'false');
+      var pin=c.querySelector('.tw-pin-indicator');if(pin)pin.textContent=p?'Pinned':'Pin';
+    });
+    var s=document.getElementById('tw-pinned-status');if(s)s.textContent=pinned.size+' Pinned';
+    var r=document.getElementById('tw-reveal-btn');if(r){r.setAttribute('aria-pressed',revealAll?'true':'false');r.textContent=revealAll?'Reset to Hover View':'Reveal All Cards';}
+  }
+  window.twTogglePin=function(id){if(pinned.has(id))pinned.delete(id);else pinned.add(id);sync();};
+  window.twSetFilter=function(cl){activeCluster=cl;document.querySelectorAll('.tw-filter-btn').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.filter===cl?'true':'false');});sync();};
+  window.twToggleRevealAll=function(){revealAll=!revealAll;sync();};
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',render);else render();
+})();
+</script>
 <script>
 (function(){
   var form=document.getElementById('velocity-diagnostic-form');
