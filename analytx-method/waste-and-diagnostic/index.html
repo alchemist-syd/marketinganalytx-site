@@ -101,9 +101,54 @@
   </div>
 </section>
 
-<!-- ═══ Section 2.3: 10-Question Diagnostic ═══ -->
+<!-- ═══ Section 2.3: 10-Question Diagnostic with Sticky MEI Gauge ═══ -->
+<style>
+.dx-split{display:grid;grid-template-columns:1fr 340px;gap:32px;align-items:start}
+@media(max-width:960px){.dx-split{grid-template-columns:1fr}.dx-sidebar{position:static!important}}
+.dx-sidebar{position:sticky;top:100px}
+.dx-panel{background:var(--white);border:1px solid var(--grey-200);border-radius:var(--radius-xl);padding:24px;box-shadow:var(--shadow-2)}
+.dx-panel-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px}
+.dx-panel-head h3{font-size:20px;font-weight:700;color:var(--burgundy-900);margin:0}
+.dx-badge{font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;background:var(--teal-700);color:var(--white);padding:4px 10px;border-radius:var(--radius-md);white-space:nowrap}
+.dx-sample-btns{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.dx-sample-btn{appearance:none;font-family:inherit;font-size:12px;font-weight:500;padding:6px 12px;border:1px solid var(--grey-200);border-radius:var(--radius-md);background:var(--white);color:var(--grey-800);cursor:pointer;transition:background .15s var(--ease),border-color .15s var(--ease)}
+.dx-sample-btn:hover{background:var(--grey-100);border-color:var(--grey-300)}
+.dx-gauge-wrap{text-align:center;padding:8px 0 12px}
+.dx-gauge-wrap svg{max-width:220px;width:100%}
+.dx-score-big{display:block;font-size:clamp(36px,4vw,48px);font-weight:700;color:var(--burgundy-900);line-height:1;margin-top:4px;font-variant-numeric:tabular-nums}
+.dx-score-label{display:block;font-size:12px;color:var(--grey-600);margin-top:4px;letter-spacing:.03em}
+.dx-status{background:var(--grey-50);border:1px solid var(--grey-200);border-radius:var(--radius-md);padding:16px;margin-top:16px}
+.dx-status-title{font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--grey-700);margin-bottom:6px}
+.dx-status p{font-size:13px;color:var(--grey-700);line-height:1.5;margin:0}
+.dx-status--high{border-left:3px solid var(--teal-700)}
+.dx-status--high .dx-status-title{color:var(--teal-700)}
+.dx-status--mid{border-left:3px solid var(--gold-500)}
+.dx-status--mid .dx-status-title{color:var(--gold-600)}
+.dx-status--low{border-left:3px solid var(--burgundy-500)}
+.dx-status--low .dx-status-title{color:var(--burgundy-500)}
+.dx-needle{transition:transform .5s cubic-bezier(.22,.61,.36,1);transform-origin:110px 110px}
+
+/* Question cards */
+.dxq-card{background:var(--white);border:1px solid var(--grey-200);border-radius:var(--radius-lg);padding:24px;margin-bottom:20px;box-shadow:var(--shadow-1)}
+.dxq-card:last-child{margin-bottom:0}
+.dxq-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px}
+.dxq-num{font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--burgundy-500)}
+.dxq-tag{font-size:10px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--teal-700);background:var(--teal-50,rgba(22,104,114,.06));border:1px solid rgba(22,104,114,.15);padding:3px 10px;border-radius:var(--radius-md);white-space:nowrap}
+.dxq-card h3{font-size:16px;font-weight:700;color:var(--burgundy-900);margin:0 0 6px}
+.dxq-card .dxq-desc{font-size:14px;color:var(--grey-700);margin:0 0 14px;line-height:1.5}
+.dxq-opts{display:flex;flex-direction:column;gap:0}
+.dxq-opts label{display:flex;align-items:flex-start;gap:10px;font-size:14px;color:var(--grey-800);cursor:pointer;padding:10px 12px;border-radius:var(--radius-md);transition:background .12s var(--ease);line-height:1.5}
+.dxq-opts label:hover{background:var(--grey-50)}
+.dxq-opts label:has(input:checked){background:rgba(22,104,114,.06)}
+.dxq-opts input[type="radio"]{margin-top:3px;accent-color:var(--teal-700);flex:none}
+.dxq-opts em{color:var(--grey-600);font-style:normal;white-space:nowrap}
+
+/* Interpretation box */
+.dx-interp{background:var(--white);border-left:4px solid var(--burgundy-700);border-radius:0 var(--radius-xl) var(--radius-xl) 0;padding:clamp(24px,3vw,36px);box-shadow:var(--shadow-1);margin-top:clamp(28px,3vw,40px)}
+</style>
+
 <section class="sect alt">
-  <div class="wrap" style="max-width:900px">
+  <div class="wrap">
 
     <div style="text-align:center;margin-bottom:clamp(28px,3.6vw,48px)">
       <span class="eyebrow eyebrow--pink">Self-assessment tool</span>
@@ -111,146 +156,179 @@
       <p class="mute mt1">Answer the 10 questions below to calculate your team's Marketing Efficiency Index (MEI).</p>
     </div>
 
-    <form id="velocity-diagnostic-form" class="diagnostic-form" onsubmit="return false">
+    <div class="dx-split">
+      <!-- Left: Questions -->
+      <div>
+        <form id="dx-form" onsubmit="return false">
 
-      <!-- Q1 -->
-      <div class="diagnostic-q">
-        <h3>1. Campaign Lead Time</h3>
-        <p class="mute">How long does it take your marketing team to take a campaign idea from brief approval to live execution?</p>
-        <div class="diagnostic-opts">
-          <label><input type="radio" name="q1" value="3"> <span>(A) 1–2 Weeks: We launch iterative test campaigns continuously. <em>(3 pts)</em></span></label>
-          <label><input type="radio" name="q1" value="2"> <span>(B) 1–2 Months: We move reasonably well, but reviews and assets create delays. <em>(2 pts)</em></span></label>
-          <label><input type="radio" name="q1" value="1"> <span>(C) 3–6+ Months: Planning cycles are long, linear, and heavily sequential. <em>(1 pt)</em></span></label>
+          <div class="dxq-card">
+            <div class="dxq-head"><span class="dxq-num">Question 01</span><span class="dxq-tag">Lead Time</span></div>
+            <h3>How long does it typically take from campaign brief to live market launch?</h3>
+            <div class="dxq-opts">
+              <label><input type="radio" name="q1" value="3"> <span>2–4 weeks for core campaigns using repeatable sprint templates. <em>(3 pts)</em></span></label>
+              <label><input type="radio" name="q1" value="2"> <span>5–10 weeks due to sequential department handoffs. <em>(2 pts)</em></span></label>
+              <label><input type="radio" name="q1" value="1"> <span>3–6+ months locked into rigid quarterly or annual plans. <em>(1 pt)</em></span></label>
+            </div>
+          </div>
+
+          <div class="dxq-card">
+            <div class="dxq-head"><span class="dxq-num">Question 02</span><span class="dxq-tag">Approval Queues</span></div>
+            <h3>How are scientific, brand, and legal approvals handled in your workflow?</h3>
+            <div class="dxq-opts">
+              <label><input type="radio" name="q2" value="3"> <span>Pre-approved claim banks with parallel SLA reviews inside each sprint. <em>(3 pts)</em></span></label>
+              <label><input type="radio" name="q2" value="2"> <span>Sequential sign-offs that occasionally pause work for 1–2 weeks. <em>(2 pts)</em></span></label>
+              <label><input type="radio" name="q2" value="1"> <span>Every deliverable enters multi-tiered queues with unpredictable wait times. <em>(1 pt)</em></span></label>
+            </div>
+          </div>
+
+          <div class="dxq-card">
+            <div class="dxq-head"><span class="dxq-num">Question 03</span><span class="dxq-tag">WIP Management</span></div>
+            <h3>How does your team handle incoming campaign requests and daily priorities?</h3>
+            <div class="dxq-opts">
+              <label><input type="radio" name="q3" value="3"> <span>Capped WIP: We enforce strict limits on active projects, finishing tasks before pulling new ones. <em>(3 pts)</em></span></label>
+              <label><input type="radio" name="q3" value="2"> <span>Priority Shifts: We try to limit overload, but urgent requests regularly disrupt active work. <em>(2 pts)</em></span></label>
+              <label><input type="radio" name="q3" value="1"> <span>Task Overload: Marketers juggle dozens of half-finished assets, causing context-switching. <em>(1 pt)</em></span></label>
+            </div>
+          </div>
+
+          <div class="dxq-card">
+            <div class="dxq-head"><span class="dxq-num">Question 04</span><span class="dxq-tag">Waste Elimination</span></div>
+            <h3>How much time does your team spend on status meetings, asset re-formatting, or unneeded content?</h3>
+            <div class="dxq-opts">
+              <label><input type="radio" name="q4" value="3"> <span>Minimal Waste: Workflows are streamlined around direct customer value and rapid testing. <em>(3 pts)</em></span></label>
+              <label><input type="radio" name="q4" value="2"> <span>Noticeable Waste: We spend too much time in status meetings or making minor edits. <em>(2 pts)</em></span></label>
+              <label><input type="radio" name="q4" value="1"> <span>High Friction: Teams are bogged down in manual tracking, agency handoffs, and large unverified campaigns. <em>(1 pt)</em></span></label>
+            </div>
+          </div>
+
+          <div class="dxq-card">
+            <div class="dxq-head"><span class="dxq-num">Question 05</span><span class="dxq-tag">Testing &amp; Risk</span></div>
+            <h3>How does your team validate major messaging shifts or new audience segmentations?</h3>
+            <div class="dxq-opts">
+              <label><input type="radio" name="q5" value="3"> <span>Minimum Viable Campaigns (MVC): We test small, low-risk hypotheses first and scale winners. <em>(3 pts)</em></span></label>
+              <label><input type="radio" name="q5" value="2"> <span>Partial Testing: We do some A/B testing on copy, but still bet heavily on large launches. <em>(2 pts)</em></span></label>
+              <label><input type="radio" name="q5" value="1"> <span>Big-Bang Rollouts: We invest heavily upfront in large, all-or-nothing campaign launches. <em>(1 pt)</em></span></label>
+            </div>
+          </div>
+
+          <div class="dxq-card">
+            <div class="dxq-head"><span class="dxq-num">Question 06</span><span class="dxq-tag">Pivot Speed</span></div>
+            <h3>If market conditions or competitor moves occur, how quickly can your team pivot tactical execution?</h3>
+            <div class="dxq-opts">
+              <label><input type="radio" name="q6" value="3"> <span>Real-Time Alignment: We adapt campaign tactics within a 2- to 4-week execution cadence. <em>(3 pts)</em></span></label>
+              <label><input type="radio" name="q6" value="2"> <span>Delayed Pivot: We can adjust, but it requires resetting quarterly budgets and approvals. <em>(2 pts)</em></span></label>
+              <label><input type="radio" name="q6" value="1"> <span>Fixed Plan Lock: Committed to annual plans; cannot pivot without scrapping months of work. <em>(1 pt)</em></span></label>
+            </div>
+          </div>
+
+          <div class="dxq-card">
+            <div class="dxq-head"><span class="dxq-num">Question 07</span><span class="dxq-tag">R&amp;D Alignment</span></div>
+            <h3>How closely integrated is your marketing engine with technical product teams, R&amp;D, and sales leadership?</h3>
+            <div class="dxq-opts">
+              <label><input type="radio" name="q7" value="3"> <span>Embedded Collaboration: Shared goals, continuous feedback, and joint planning align execution. <em>(3 pts)</em></span></label>
+              <label><input type="radio" name="q7" value="2"> <span>Hand-Off Relationship: Marketing is briefed when a product is near completion, leading to messaging gaps. <em>(2 pts)</em></span></label>
+              <label><input type="radio" name="q7" value="1"> <span>Complete Silos: Marketing operates independently through rigid ticketing systems with little dialogue. <em>(1 pt)</em></span></label>
+            </div>
+          </div>
+
+          <div class="dxq-card">
+            <div class="dxq-head"><span class="dxq-num">Question 08</span><span class="dxq-tag">Performance Metrics</span></div>
+            <h3>How and when does your organization measure campaign success?</h3>
+            <div class="dxq-opts">
+              <label><input type="radio" name="q8" value="3"> <span>Live In-Flight KPIs: We track velocity, throughput, and conversion metrics during execution. <em>(3 pts)</em></span></label>
+              <label><input type="radio" name="q8" value="2"> <span>Post-Campaign Reviews: We evaluate campaign performance 30–60 days post-launch. <em>(2 pts)</em></span></label>
+              <label><input type="radio" name="q8" value="1"> <span>Post-Mortem Vanity Metrics: We evaluate KPIs so long after execution that results aren't actionable. <em>(1 pt)</em></span></label>
+            </div>
+          </div>
+
+          <div class="dxq-card">
+            <div class="dxq-head"><span class="dxq-num">Question 09</span><span class="dxq-tag">Governance</span></div>
+            <h3>How do corporate management and marketing teams reconcile annual budgets with day-to-day execution?</h3>
+            <div class="dxq-opts">
+              <label><input type="radio" name="q9" value="3"> <span>Hybrid Governance: Executive milestone guardrails paired with autonomous, iterative squad execution. <em>(3 pts)</em></span></label>
+              <label><input type="radio" name="q9" value="2"> <span>Semi-Flexible: Annual budgets exist, but mid-year adjustments require lengthy justification. <em>(2 pts)</em></span></label>
+              <label><input type="radio" name="q9" value="1"> <span>Rigid Waterfall: Locked line-item budgets mandate exact milestone adherence regardless of signals. <em>(1 pt)</em></span></label>
+            </div>
+          </div>
+
+          <div class="dxq-card">
+            <div class="dxq-head"><span class="dxq-num">Question 10</span><span class="dxq-tag">AI &amp; Search</span></div>
+            <h3>How responsive is your content strategy to generative search engines and evolving technical buyer queries?</h3>
+            <div class="dxq-opts">
+              <label><input type="radio" name="q10" value="3"> <span>Continuous Knowledge Engine: We publish validated technical content frequently, keeping indexation fresh. <em>(3 pts)</em></span></label>
+              <label><input type="radio" name="q10" value="2"> <span>Periodic Updates: We update digital assets and SEO keywords every few quarters. <em>(2 pts)</em></span></label>
+              <label><input type="radio" name="q10" value="1"> <span>Stale Footprint: Long campaign cycles leave us quoted in AI tools with year-old data or missing entirely. <em>(1 pt)</em></span></label>
+            </div>
+          </div>
+
+        </form>
+
+        <!-- Scoring interpretation -->
+        <div class="dx-interp">
+          <h3 style="font-size:clamp(20px,2.2vw,24px);font-weight:700;color:var(--burgundy-900);margin-bottom:16px">Understanding Your Efficiency Index</h3>
+          <ul style="color:var(--grey-800);line-height:1.7;font-size:15px;margin-bottom:24px;padding-left:20px">
+            <li><strong>25–30 Points | High Velocity Engine:</strong> Your operations embrace flow and agility. You are positioned to maintain competitive advantage.</li>
+            <li><strong>17–24 Points | Operational Friction Zone:</strong> Your organization experiences campaign lag and review queue friction. Inefficient processes eat into your ROI.</li>
+            <li><strong>10–16 Points | Pipeline Stagnation:</strong> Your team is constrained by rigid planning and TIMWOODS waste. Time-to-market exposes your business to agile competitors.</li>
+          </ul>
+          <p style="color:var(--grey-800);line-height:1.6;margin-bottom:24px">If your score reveals campaign delays or approval bottlenecks, your business is paying a hidden operational friction tax. The <strong>Analytx Marketing Method</strong> replaces slow waterfall planning with Lean waste removal and Agile execution.</p>
+          <a class="btn btn--md btn--accent" href="/analytx-method/framework-and-roi/">Learn About the Operational Architecture<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
         </div>
       </div>
 
-      <!-- Q2 -->
-      <div class="diagnostic-q">
-        <h3>2. Queue Time and Approval Bottlenecks</h3>
-        <p class="mute">When creative or technical content is ready, how long does it sit idle waiting for legal, brand, or executive sign-off?</p>
-        <div class="diagnostic-opts">
-          <label><input type="radio" name="q2" value="3"> <span>(A) Minimal Delay: Stakeholders review increments rapidly during fixed review cycles. <em>(3 pts)</em></span></label>
-          <label><input type="radio" name="q2" value="2"> <span>(B) Moderate Waiting: Approval delays occasionally stall campaign momentum. <em>(2 pts)</em></span></label>
-          <label><input type="radio" name="q2" value="1"> <span>(C) Severe Friction: Assets languish in queues for weeks, consuming most of lead time. <em>(1 pt)</em></span></label>
+      <!-- Right: Sticky MEI Gauge -->
+      <div class="dx-sidebar">
+        <div class="dx-panel">
+          <div class="dx-panel-head">
+            <h3>Marketing Efficiency Index</h3>
+            <span class="dx-badge" id="dx-answered">0 / 10 Answered</span>
+          </div>
+
+          <div class="dx-sample-btns">
+            <button type="button" class="dx-sample-btn" onclick="dxLoadSample('stagnant')">Sample: Stagnant Team</button>
+            <button type="button" class="dx-sample-btn" onclick="dxLoadSample('friction')">Sample: Friction Team</button>
+            <button type="button" class="dx-sample-btn" onclick="dxReset()">Reset Diagnostic</button>
+          </div>
+
+          <div class="dx-gauge-wrap">
+            <!-- SVG Speedometer Arc Gauge -->
+            <svg viewBox="0 0 220 140" xmlns="http://www.w3.org/2000/svg" aria-label="MEI score gauge">
+              <!-- Background track -->
+              <path d="M20 120 A90 90 0 0 1 200 120" fill="none" stroke="#f0eced" stroke-width="16" stroke-linecap="round"/>
+              <!-- Burgundy zone: 10-16 (scores 10-16 → 0% to 30% of arc) -->
+              <path d="M20 120 A90 90 0 0 1 200 120" fill="none" stroke-width="16" stroke-linecap="round"
+                stroke="#a83050" stroke-dasharray="84.8 282.7" stroke-dashoffset="0"
+                style="opacity:.25"/>
+              <!-- Gold zone: 17-24 (30% to 70% of arc) -->
+              <path d="M20 120 A90 90 0 0 1 200 120" fill="none" stroke-width="16" stroke-linecap="round"
+                stroke="#c9941e" stroke-dasharray="113.1 282.7" stroke-dashoffset="-84.8"
+                style="opacity:.25"/>
+              <!-- Teal zone: 25-30 (70% to 100% of arc) -->
+              <path d="M20 120 A90 90 0 0 1 200 120" fill="none" stroke-width="16" stroke-linecap="round"
+                stroke="#166872" stroke-dasharray="84.8 282.7" stroke-dashoffset="-197.9"
+                style="opacity:.25"/>
+              <!-- Zone labels -->
+              <text x="38" y="96" font-size="8" fill="#a83050" font-weight="600" font-family="system-ui">10</text>
+              <text x="88" y="28" font-size="8" fill="#c9941e" font-weight="600" font-family="system-ui">20</text>
+              <text x="176" y="96" font-size="8" fill="#166872" font-weight="600" font-family="system-ui">30</text>
+              <!-- Needle -->
+              <g id="dx-needle" class="dx-needle" style="transform:rotate(-90deg)">
+                <line x1="110" y1="120" x2="110" y2="38" stroke="var(--burgundy-900)" stroke-width="2.5" stroke-linecap="round"/>
+                <circle cx="110" cy="120" r="5" fill="var(--burgundy-900)"/>
+              </g>
+            </svg>
+            <span class="dx-score-big" id="dx-score">-- / 30</span>
+            <span class="dx-score-label">MEI Composite Score (Range: 10–30)</span>
+          </div>
+
+          <div class="dx-status" id="dx-status">
+            <div class="dx-status-title">Awaiting Diagnostic Input</div>
+            <p>Answer all 10 questions on the left — or load a sample profile above — to classify your team into High Velocity (25–30), Operational Friction (17–24), or Pipeline Stagnation (10–16).</p>
+          </div>
         </div>
       </div>
 
-      <!-- Q3 -->
-      <div class="diagnostic-q">
-        <h3>3. Work-In-Progress (WIP) Concentration</h3>
-        <p class="mute">How does your team handle incoming campaign requests and daily priorities?</p>
-        <div class="diagnostic-opts">
-          <label><input type="radio" name="q3" value="3"> <span>(A) Capped WIP: We enforce strict limits on active projects, finishing tasks before pulling new ones. <em>(3 pts)</em></span></label>
-          <label><input type="radio" name="q3" value="2"> <span>(B) Priority Shifts: We try to limit overload, but urgent requests regularly disrupt active work. <em>(2 pts)</em></span></label>
-          <label><input type="radio" name="q3" value="1"> <span>(C) Task Overload: Marketers juggle dozens of half-finished assets, causing context-switching. <em>(1 pt)</em></span></label>
-        </div>
-      </div>
-
-      <!-- Q4 -->
-      <div class="diagnostic-q">
-        <h3>4. Eliminating Non-Value-Adding Work (TIMWOODS)</h3>
-        <p class="mute">How much time does your team spend on status meetings, asset re-formatting, or unneeded content?</p>
-        <div class="diagnostic-opts">
-          <label><input type="radio" name="q4" value="3"> <span>(A) Minimal Waste: Workflows are streamlined around direct customer value and rapid testing. <em>(3 pts)</em></span></label>
-          <label><input type="radio" name="q4" value="2"> <span>(B) Noticeable Waste: We spend too much time in status meetings or making minor edits. <em>(2 pts)</em></span></label>
-          <label><input type="radio" name="q4" value="1"> <span>(C) High Friction: Teams are bogged down in manual tracking, agency handoffs, and large unverified campaigns. <em>(1 pt)</em></span></label>
-        </div>
-      </div>
-
-      <!-- Q5 -->
-      <div class="diagnostic-q">
-        <h3>5. Campaign Testing and Risk Management</h3>
-        <p class="mute">How does your team validate major messaging shifts or new audience segmentations?</p>
-        <div class="diagnostic-opts">
-          <label><input type="radio" name="q5" value="3"> <span>(A) Minimum Viable Campaigns (MVC): We test small, low-risk hypotheses first and scale winners. <em>(3 pts)</em></span></label>
-          <label><input type="radio" name="q5" value="2"> <span>(B) Partial Testing: We do some A/B testing on copy, but still bet heavily on large launches. <em>(2 pts)</em></span></label>
-          <label><input type="radio" name="q5" value="1"> <span>(C) Big-Bang Rollouts: We invest heavily upfront in large, all-or-nothing campaign launches. <em>(1 pt)</em></span></label>
-        </div>
-      </div>
-
-      <!-- Q6 -->
-      <div class="diagnostic-q">
-        <h3>6. Pivoting Capacity</h3>
-        <p class="mute">If market conditions or competitor moves occur, how quickly can your team pivot tactical execution?</p>
-        <div class="diagnostic-opts">
-          <label><input type="radio" name="q6" value="3"> <span>(A) Real-Time Alignment: We adapt campaign tactics within a 2- to 4-week execution cadence. <em>(3 pts)</em></span></label>
-          <label><input type="radio" name="q6" value="2"> <span>(B) Delayed Pivot: We can adjust, but it requires resetting quarterly budgets and approvals. <em>(2 pts)</em></span></label>
-          <label><input type="radio" name="q6" value="1"> <span>(C) Fixed Plan Lock: Committed to annual plans; cannot pivot without scrapping months of work. <em>(1 pt)</em></span></label>
-        </div>
-      </div>
-
-      <!-- Q7 -->
-      <div class="diagnostic-q">
-        <h3>7. Technical and R&amp;D Alignment</h3>
-        <p class="mute">How closely integrated is your marketing engine with technical product teams, R&amp;D, and sales leadership?</p>
-        <div class="diagnostic-opts">
-          <label><input type="radio" name="q7" value="3"> <span>(A) Embedded Collaboration: Shared goals, continuous feedback, and joint planning align execution. <em>(3 pts)</em></span></label>
-          <label><input type="radio" name="q7" value="2"> <span>(B) Hand-Off Relationship: Marketing is briefed when a product is near completion, leading to messaging gaps. <em>(2 pts)</em></span></label>
-          <label><input type="radio" name="q7" value="1"> <span>(C) Complete Silos: Marketing operates independently through rigid ticketing systems with little dialogue. <em>(1 pt)</em></span></label>
-        </div>
-      </div>
-
-      <!-- Q8 -->
-      <div class="diagnostic-q">
-        <h3>8. Performance Metrics and Analytics</h3>
-        <p class="mute">How and when does your organization measure campaign success?</p>
-        <div class="diagnostic-opts">
-          <label><input type="radio" name="q8" value="3"> <span>(A) Live In-Flight KPIs: We track velocity, throughput, and conversion metrics during execution. <em>(3 pts)</em></span></label>
-          <label><input type="radio" name="q8" value="2"> <span>(B) Post-Campaign Reviews: We evaluate campaign performance 30–60 days post-launch. <em>(2 pts)</em></span></label>
-          <label><input type="radio" name="q8" value="1"> <span>(C) Post-Mortem Vanity Metrics: We evaluate KPIs so long after execution that results aren't actionable. <em>(1 pt)</em></span></label>
-        </div>
-      </div>
-
-      <!-- Q9 -->
-      <div class="diagnostic-q">
-        <h3>9. Governance and Budget Structure</h3>
-        <p class="mute">How do corporate management and marketing teams reconcile annual budgets with day-to-day execution?</p>
-        <div class="diagnostic-opts">
-          <label><input type="radio" name="q9" value="3"> <span>(A) Hybrid Governance: Executive milestone guardrails paired with autonomous, iterative squad execution. <em>(3 pts)</em></span></label>
-          <label><input type="radio" name="q9" value="2"> <span>(B) Semi-Flexible: Annual budgets exist, but mid-year adjustments require lengthy justification. <em>(2 pts)</em></span></label>
-          <label><input type="radio" name="q9" value="1"> <span>(C) Rigid Waterfall: Locked line-item budgets mandate exact milestone adherence regardless of signals. <em>(1 pt)</em></span></label>
-        </div>
-      </div>
-
-      <!-- Q10 -->
-      <div class="diagnostic-q diagnostic-q--last">
-        <h3>10. Digital and AI Search Visibility (AEO Integration)</h3>
-        <p class="mute">How responsive is your content strategy to generative search engines and evolving technical buyer queries?</p>
-        <div class="diagnostic-opts">
-          <label><input type="radio" name="q10" value="3"> <span>(A) Continuous Knowledge Engine: We publish validated technical content frequently, keeping indexation fresh. <em>(3 pts)</em></span></label>
-          <label><input type="radio" name="q10" value="2"> <span>(B) Periodic Updates: We update digital assets and SEO keywords every few quarters. <em>(2 pts)</em></span></label>
-          <label><input type="radio" name="q10" value="1"> <span>(C) Stale Footprint: Long campaign cycles leave us quoted in AI tools with year-old data or missing entirely. <em>(1 pt)</em></span></label>
-        </div>
-      </div>
-
-      <div style="text-align:center;padding-top:12px">
-        <button type="button" class="btn btn--lg btn--primary" id="diagnostic-submit">Calculate My Efficiency Index</button>
-      </div>
-
-    </form>
-
-    <!-- Results — hidden until submit -->
-    <div id="diagnostic-results" class="diagnostic-results" hidden>
-      <div class="diagnostic-score-box" id="diagnostic-score-box">
-        <span class="diagnostic-score-label">Your Marketing Efficiency Index</span>
-        <span class="diagnostic-score-num" id="diagnostic-score-num">0</span>
-        <span class="diagnostic-score-of">out of 30</span>
-      </div>
-      <h3 class="h3 mt3" id="diagnostic-band-title"></h3>
-      <p class="mt1" id="diagnostic-band-desc"></p>
-    </div>
-
-    <!-- Scoring interpretation (always visible) -->
-    <div style="margin-top:clamp(36px,4vw,56px);background:var(--white);border-left:4px solid var(--burgundy-700);border-radius:0 var(--radius-xl) var(--radius-xl) 0;padding:clamp(24px,3vw,36px);box-shadow:var(--shadow-1)">
-      <h3 style="font-size:clamp(20px,2.2vw,24px);font-weight:700;color:var(--burgundy-900);margin-bottom:16px">Understanding Your Efficiency Index</h3>
-      <ul style="color:var(--grey-800);line-height:1.7;font-size:15px;margin-bottom:24px;padding-left:20px">
-        <li><strong>25–30 Points | High Velocity Engine:</strong> Your operations embrace flow and agility. You are positioned to maintain competitive advantage.</li>
-        <li><strong>17–24 Points | Operational Friction Zone:</strong> Your organization experiences campaign lag and review queue friction. Inefficient processes eat into your ROI.</li>
-        <li><strong>10–16 Points | Pipeline Stagnation:</strong> Your team is constrained by rigid planning and TIMWOODS waste. Time-to-market exposes your business to agile competitors.</li>
-      </ul>
-      <p style="color:var(--grey-800);line-height:1.6;margin-bottom:24px">If your score reveals campaign delays or approval bottlenecks, your business is paying a hidden operational friction tax. The <strong>Analytx Marketing Method</strong> replaces slow waterfall planning with Lean waste removal and Agile execution.</p>
-      <a class="btn btn--md btn--accent" href="/analytx-method/framework-and-roi/">Learn About the Operational Architecture<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
-    </div>
+    </div><!-- /.dx-split -->
 
   </div>
 </section>
@@ -371,50 +449,86 @@
 })();
 </script>
 <script>
+/* MEI Diagnostic — Live Scoring with Gauge */
 (function(){
-  var form=document.getElementById('velocity-diagnostic-form');
-  var btn=document.getElementById('diagnostic-submit');
-  var resultsEl=document.getElementById('diagnostic-results');
-  var scoreBox=document.getElementById('diagnostic-score-box');
-  var scoreNum=document.getElementById('diagnostic-score-num');
-  var bandTitle=document.getElementById('diagnostic-band-title');
-  var bandDesc=document.getElementById('diagnostic-band-desc');
+  var form=document.getElementById('dx-form');
+  var needle=document.getElementById('dx-needle');
+  var scoreEl=document.getElementById('dx-score');
+  var answeredEl=document.getElementById('dx-answered');
+  var statusEl=document.getElementById('dx-status');
 
   var bands=[
-    {min:25,max:30,cls:'high',title:'High Velocity Engine (25–30)',desc:'Your operations embrace flow and agility. You are positioned to maintain competitive advantage. The Analytx Method can help you sustain this edge and optimize further.'},
-    {min:17,max:24,cls:'mid',title:'Operational Friction Zone (17–24)',desc:'Your organization experiences campaign lag and review queue friction. Inefficient processes eat into your ROI. The Analytx Method targets these friction points to accelerate your execution velocity.'},
-    {min:10,max:16,cls:'low',title:'Pipeline Stagnation (10–16)',desc:'Your team is constrained by rigid planning and TIMWOODS waste. Time-to-market exposes your business to agile competitors. A full operational transformation using the Analytx Method is recommended.'}
+    {min:25,max:30,cls:'high',title:'High Velocity Engine',color:'var(--teal-700)',
+     desc:'Your operations embrace flow and agility. You are positioned to maintain competitive advantage. The Analytx Method can help you sustain this edge and optimize further.'},
+    {min:17,max:24,cls:'mid',title:'Operational Friction Zone',color:'var(--gold-600)',
+     desc:'Your organization experiences campaign lag and review queue friction. Inefficient processes eat into your ROI. The Analytx Method targets these friction points to accelerate your execution velocity.'},
+    {min:10,max:16,cls:'low',title:'Pipeline Stagnation',color:'var(--burgundy-500)',
+     desc:'Your team is constrained by rigid planning and TIMWOODS waste. Time-to-market exposes your business to agile competitors. A full operational transformation using the Analytx Method is recommended.'}
   ];
 
-  btn.addEventListener('click',function(){
+  // Needle: score 10 = -90deg (far left), score 30 = 90deg (far right), 0 answered = -90deg
+  function scoreToAngle(score){
+    if(score===0) return -90;
+    // Map 10–30 to -90 to +90
+    return ((score-10)/20)*180 - 90;
+  }
+
+  function updateGauge(){
     var total=0, answered=0;
     for(var i=1;i<=10;i++){
       var sel=form.querySelector('input[name="q'+i+'"]:checked');
       if(sel){total+=parseInt(sel.value,10);answered++;}
     }
-    if(answered<10){
-      // Highlight unanswered
-      for(var j=1;j<=10;j++){
-        var q=form.querySelector('input[name="q'+j+'"]:checked');
-        var block=form.querySelectorAll('.diagnostic-q')[j-1];
-        if(!q){block.style.outline='2px solid var(--burgundy-500)';block.style.outlineOffset='8px';}
-        else{block.style.outline='none';}
-      }
-      return;
+    // Update answered badge
+    answeredEl.textContent=answered+' / 10 Answered';
+
+    // Update score display
+    if(answered===0){
+      scoreEl.textContent='-- / 30';
+      needle.style.transform='rotate(-90deg)';
+    } else {
+      scoreEl.textContent=total+' / 30';
+      needle.style.transform='rotate('+scoreToAngle(total)+'deg)';
     }
-    // Clear highlights
-    form.querySelectorAll('.diagnostic-q').forEach(function(b){b.style.outline='none';});
 
-    var band=bands[2]; // default low
-    for(var k=0;k<bands.length;k++){if(total>=bands[k].min&&total<=bands[k].max){band=bands[k];break;}}
+    // Update status
+    if(answered<10){
+      statusEl.className='dx-status';
+      statusEl.innerHTML='<div class="dx-status-title">Awaiting Diagnostic Input</div><p>Answer all 10 questions on the left — or load a sample profile above — to classify your team into High Velocity (25–30), Operational Friction (17–24), or Pipeline Stagnation (10–16).</p>';
+    } else {
+      var band=bands[2];
+      for(var k=0;k<bands.length;k++){if(total>=bands[k].min&&total<=bands[k].max){band=bands[k];break;}}
+      statusEl.className='dx-status dx-status--'+band.cls;
+      statusEl.innerHTML='<div class="dx-status-title">'+band.title+' ('+total+'/30)</div><p>'+band.desc+'</p>';
+    }
+  }
 
-    scoreNum.textContent=total;
-    scoreBox.className='diagnostic-score-box diagnostic-score-box--'+band.cls;
-    bandTitle.textContent=band.title;
-    bandDesc.textContent=band.desc;
-    resultsEl.hidden=false;
-    resultsEl.scrollIntoView({behavior:'smooth',block:'center'});
-  });
+  // Listen for radio changes
+  form.addEventListener('change', updateGauge);
+
+  // Sample presets
+  var samples={
+    stagnant:[1,1,1,1,1,1,1,1,1,1],
+    friction:[1,2,2,1,2,1,2,2,1,2]
+  };
+
+  window.dxLoadSample=function(key){
+    var vals=samples[key];
+    if(!vals) return;
+    for(var i=0;i<10;i++){
+      var radios=form.querySelectorAll('input[name="q'+(i+1)+'"]');
+      radios.forEach(function(r){r.checked=(parseInt(r.value,10)===vals[i]);});
+    }
+    updateGauge();
+  };
+
+  window.dxReset=function(){
+    form.reset();
+    updateGauge();
+  };
+
+  // Init
+  updateGauge();
 })();
 </script>
 </body></html>

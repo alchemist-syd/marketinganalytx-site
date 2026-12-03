@@ -17,7 +17,8 @@
 .pillar:nth-child(3) .pillar-num{color:var(--gold-500)}
 .pillar h3{font-size:clamp(20px,2vw,24px);font-weight:700;color:var(--burgundy-900);margin-top:10px}
 
-.crisis-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:clamp(16px,1.8vw,24px)}
+.crisis-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(16px,1.8vw,24px)}
+@media(max-width:640px){.crisis-grid{grid-template-columns:1fr}}
 .crisis-card{background:var(--white);border:1px solid var(--grey-200);border-radius:var(--radius-lg);padding:clamp(24px,2.6vw,34px);transition:transform 200ms var(--ease),box-shadow 200ms var(--ease)}
 .crisis-card:hover{transform:translateY(-2px);box-shadow:var(--shadow-2)}
 .crisis-card h3{color:var(--burgundy-700);font-size:18px;font-weight:700;margin-bottom:14px}
@@ -137,7 +138,7 @@
       </div>
       <div class="pillar">
         <span class="pillar-num">Pillar 03</span>
-        <h3>Stage-Gate Governance</h3>
+        <h3>Stage-Gate Control</h3>
         <p class="mt2" style="color:var(--grey-800);line-height:1.6">Preserves corporate budget predictability, brand compliance, and executive alignment through structured stage gates while granting full operational autonomy to marketing squads.</p>
       </div>
     </div>
