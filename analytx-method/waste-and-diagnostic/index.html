@@ -126,7 +126,7 @@
 .dx-status--mid .dx-status-title{color:var(--gold-600)}
 .dx-status--low{border-left:3px solid var(--burgundy-500)}
 .dx-status--low .dx-status-title{color:var(--burgundy-500)}
-.dx-needle{transition:transform .5s cubic-bezier(.22,.61,.36,1);transform-origin:110px 110px}
+.dx-needle{transition:transform .5s cubic-bezier(.22,.61,.36,1);transform-origin:110px 120px}
 
 /* Question cards */
 .dxq-card{background:var(--white);border:1px solid var(--grey-200);border-radius:var(--radius-lg);padding:24px;margin-bottom:20px;box-shadow:var(--shadow-1)}
@@ -468,9 +468,9 @@
 
   // Needle: score 10 = -90deg (far left), score 30 = 90deg (far right), 0 answered = -90deg
   function scoreToAngle(score){
-    if(score===0) return -90;
-    // Map 10–30 to -90 to +90
-    return ((score-10)/20)*180 - 90;
+    // Clamp to valid range 10–30, then map to -90° to +90°
+    var s=Math.max(10,Math.min(30,score));
+    return ((s-10)/20)*180 - 90;
   }
 
   function updateGauge(){
