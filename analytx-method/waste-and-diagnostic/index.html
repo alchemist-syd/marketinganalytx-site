@@ -468,9 +468,9 @@
 
   // Needle: score 10 = -90deg (far left), score 30 = 90deg (far right), 0 answered = -90deg
   function scoreToAngle(score){
-    // Clamp to valid range 10–30, then map to -90° to +90°
-    var s=Math.max(10,Math.min(30,score));
-    return ((s-10)/20)*180 - 90;
+    // Map 0–30 linearly to -90° to +90° so every point moves the needle
+    var s=Math.max(0,Math.min(30,score));
+    return (s/30)*180 - 90;
   }
 
   function updateGauge(){
